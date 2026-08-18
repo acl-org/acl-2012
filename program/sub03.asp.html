@@ -1,0 +1,5192 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>*** ACL2012 ***</title>
+<style type="text/css">
+.sub-body table tr td table tr .contents-in table tr .contents-into .graybox tr .grayin {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into table tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in table tr .contents-into .tbl tr .tbl-left {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-left {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .stitle-into {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td table tr .contents-in .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-tab-line {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-right div {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-right {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .tbl-right {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .stitle-into div a strong {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+.sub-body table tr td .tbl tr .stitle-into a strong {
+	font-family: Tahoma, Geneva, sans-serif;
+}
+</style>
+</head>
+<link rel="stylesheet" href="../style/style.css" type="text/css">
+<body class="sub-body">
+<table border="0" align="center" cellpadding="0" cellspacing="0" width="998">
+  <tr>
+    <td valign="top" width="245" >
+
+<table border="0" cellpadding="0" cellspacing="0" >
+      <tr>
+        <td><a href="../index.html"><img src="../images/logo.gif" border="0" /></a></td>
+      </tr>
+      <tr>
+        <td class="left-line"><br />
+		<!-- menu//-->
+              <div class="box">
+                <ul class="tab_box1">
+                  <li><a href="../about/sub01.asp.html">About ACL 2012 </a></li>
+                  <li class="sub"><a href="../about/sub01.asp.html">- Welcome Message</a></li>
+                  <li class="sub"><a href="../about/sub02.asp.html">- Overview</a></li>
+		          <li class="sub"><a href="../about/sub03.asp.html">- Committees</a></li>
+				  <li class="sub"><a href="../about/sub06.asp.html">- Program Committee </a></li>
+                  <li class="sub"><a href="../about/sub04.asp.html">- Venue </a></li>
+		          <li class="sub"><a href="../about/sub05.asp.html">- Important Dates </a></li>
+				  <li class="sub"><a href="../about/sub07.asp.html">- Photo from ACL 2012 </a></li>
+                  <li><a href="sub00.asp.html">Program</a></li>
+				  <li class="sub"><a href="sub00.asp.html">- Accepted Papers</a></li>
+				  <li class="sub"><a href="introduction.asp.html">- Instructions for Authors</a></li>
+                  <li class="sub"><a href="sub01.asp.html">- ACL 50th Anniversary Lectures (keynote speech)</a></li>
+                  <li class="sub"><a href="sub02.asp.html">- Program at a Glance</a></li>
+                  <li class="on"><a href="sub03.asp.html">- Daily Program</a></li>
+                  <li class="sub"><a href="sub04.asp.html">- Workshops</a></li>
+                  <li class="sub"><a href="sub05.asp.html">- Tutorial</a></li>
+				  <li class="sub"><a href="sub06.asp.html">- Social Programs </a></li>
+				  <li class="sub"><a href="http://emnlp-conll2012.unige.ch/">- EMNLP-CoNLL 2012</a></li>
+				  
+
+		 <li><a href="../call/sub02.asp.html">Call for papers</a></li>		 				  
+                  <li class="sub"><a href="../call/sub02.asp.html">-  Call for System Demonstrations</a></li>
+		  <li class="sub"><a href="../call/sub03.asp.html">-  Call for Workshop Proposals</a></li>
+		  <li class="sub"><a href="../call/sub04.asp.html">-  CFP: Student Research Workshop</a></li>
+		  <li class="sub"><a href="../call/sub05.asp.html">-  CFP: Rediscovering 50 Years of Discoveries</a></li>
+		   <li class="sub"><a href="../call/sub06.asp.html">-  CFP: EMNLP-CoNLL 2012</a></li>
+                  <li><a
+                  <li><a href="../registration/sub01.asp.html">Registration</a></li>
+				  <li><a href="../student/sub01.asp.html">Student Volunteers</a></li>
+                  <li><a href="../accommodation/sub01.asp.html">Accommodation</a></li>
+                  <li><a href="../information/sub01.asp.html">General Information</a></li>
+                  <li class="sub"><a href="../information/sub01.asp.html">- Host Country, Korea</a></li>
+                  <li class="sub"><a href="../information/sub02.asp.html">- Host City, Jeju Island</a></li>
+                  <li class="sub"><a href="../information/sub03.asp.html">- Getting to Jeju</a></li>
+                  <li class="sub"><a href="../information/sub04.asp.html">- Travel Information</a></li>
+                  <li class="sub"><a href="../information/sub05.asp.html">- Useful Information </a></li>
+                  <li><a href="../sponsorship/sub01.asp.html">Sponsorship</a></li>
+		  <li class="sub"><a href="../sponsorship/sub02.asp.html">- Sponsorship</a></li>
+                  <li><a href="../board/news_list.asp.html">News Board</a></li>
+		  <li><a href="http://isoft.postech.ac.kr/sigdial2012/index.html">Satellite Events</a></li>
+		  <li class="sub"><a href="http://isoft.postech.ac.kr/sigdial2012/index.html">- SIGdial 2012</a></li>
+                </ul>
+              </div>
+<!-- menu//-->
+              
+        </td>
+      </tr>
+      <tr>
+        <td height="69" align="center"><img src="../images/logo_bottom.gif" /></a></td>
+      </tr>
+      <tr>
+        <td height="1" bgcolor="CCCCCC"> </td>
+      </tr>
+      <tr>
+        <td><a href="http://twitter.com/ACL2012_Korea" target="_blank"><img src="../images/img_sns.gif" /></a></td>
+      </tr>
+    </table>
+	</td>
+    <td valign="top">
+	<table  border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><img src="../images/sub01.jpg" /></td>
+      </tr>
+      <tr>
+        <td class="contents-in"><table width="100%" border="0">
+          <tr>
+            <td class="title"><img src="../images/title_program_daily.gif"/></td>
+          </tr>
+        </table>
+            <table width="100%" border="0" cellspacing="0">
+              <tr>
+                <td class="contents-into">
+                
+                        <table width="100%" border="0" cellspacing="1" class="graybox">
+                               
+                        </table>
+                
+                        <table width="100%" border="0" cellspacing="0">
+                          <tr>
+                            <td bgcolor="#DDDDDD" class="stitle-into">Sunday, July 8 at the Shilla Jeju</td>
+                          </tr>
+                        </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                        </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td width="69%" class="tbl-tab-line"><div align="center">EVENT</div></td>
+              <td width="16%" class="tbl-tab-line"><div align="center">LOCATION</div></td>
+            </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl"><tr>
+              <td width="15%" rowspan="3" class="tbl-tab-line"><div align="center">9:00-12:30</div></td>
+              <td width="69%" class="tbl-left"><div align="left"><strong><a href="tutorial1-1.asp.html">Qualitative Modeling of Spatial Prepositions and Motion Expressions</a></strong><br />
+                Inderjeet Mani and James Pustejovsky 
+              </div></td>
+              <td width="16%" class="tbl-left"><div align="center">Weolla room (5F)</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-left"><strong><a href="tutorial1-2.asp.html">State-of-the-Art Kernels for Natural Language Processing</a></strong><br />
+                Alessandro Moschitti </td>
+              <td class="tbl-left"><div align="center">Lotus 1 (3F)</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-left"><strong><a href="tutorial1-3.asp.html">Topic Models, Latent Space Models, Sparse Coding, and All That: A systematic understanding of probabilistic semantic extraction in large corpus</a></strong><br />
+                Eric Xing </td>
+              <td class="tbl-left"><div align="center">Lotus 2,3 (3F)</div></td>
+            </tr>
+            <tr>
+              <td rowspan="3" class="tbl-tab-line"><div align="center">14:00-17:30</div></td>
+              <td class="tbl-left"><strong><a href="tutorial2-1.asp.html">Multilingual Subjectivity and Sentiment Analysis</a></strong><br />
+Rada Mihalcea, Carmen Banea and Janyce Wiebe</td>
+              <td class="tbl-left"><div align="center">Weolla room (5F)</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-left"><strong><a href="tutorial2-2.asp.html">Deep Learning for NLP (without Magic)</a></strong><br />
+                Richard Socher, Yoshua Bengio and Christopher D. Manning </td>
+              <td class="tbl-left"><div align="center">Lotus 2,3 (3F)</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-left"><strong><a href="tutorial2-3.asp.html">Graph-based Semi-Supervised Learning Algorithms for NLP</a></strong><br />
+                Amar Subramanya and Partha Pratim Talukdar </td>
+              <td class="tbl-left"><div align="center">Lotus 1 (3F)</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">18:00-21:00</div></td>
+              <td class="tbl-left">Welcome reception</td>
+              <td class="tbl-left"><div align="center">Halla hall</div></td>
+            </tr>
+            
+             
+             <tr>
+               <td colspan="5" class="stitle-into">&nbsp;</td>
+             </tr>
+             <tr>
+               <td colspan="5"td bgcolor="#DDDDDD" class="stitle-into">Monday, July 9 at ICC JEJU</td>
+             </tr>
+           </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td class="tbl-tab-line"><div align="center">EVENT</div></td>
+              </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">8:45-9:00</div></td>
+              <td colspan="5" class="tbl-left">Opening session (Tamna A)</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">9:00-10:30</div></td>
+              <td colspan="5" class="tbl-left">Invited Talk: <a href="sub01.asp.html">Remembrance of ACLs past</a>, by Aravind K. Joshi (Tamna A)</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+            </tr>
+            <tr>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#1A">1A</a><BR />
+              Machine TranslationⅠ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#1B">1B</a><BR />SpeechⅠ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#1C">1C</a><BR />DiscourseⅠ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#1D">1D</a><BR />Time</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#1E">1E</a><BR />MeaningⅠ</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-14:00</div></td>
+              <td colspan="5" class="tbl-left">Lunch break</td>
+              </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">14:00-15:30</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+            </tr>
+            <tr>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#2A">2A</a><br />
+                Machine TranslationⅡ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#2B">2B</a><br />
+                SpeechⅡ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#2C">2C</a><br />
+                ParsingⅠ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#2D">2D</a><br />
+                Chinese lexical processing</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#2E">2E</a><br />
+                Lexical semantics</div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">16:00-17:30</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+              </tr>
+            <tr>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#3A">3A</a><br />
+                Machine Translation Ⅲ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#3B">3B</a><br />
+                Aspect</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#3C">3C</a><br />
+               Generation and Machine Reading</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#3D">3D</a><br />
+               Dialogue and Discourse</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#3E">3E</a><br />
+                Lexicon</div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">18:00-20:30</div></td>
+              <td colspan="5" class="tbl-left">Poster &amp; Dinner session (3F lobby): <a href="sub03.asp.html#P-L">Long papers</a>, <a href="sub03.asp.html#P-S">Short papers</a>, <a href="sub03.asp.html#P-SRW">Student Research Workshop</a></td>
+              </tr>
+          
+           <tr>
+               <td colspan="6" class="stitle-into">&nbsp;</td>
+             </tr>
+             <tr>
+               <td colspan="6"td bgcolor="#DDDDDD" class="stitle-into">Tuesday, July 10 at ICC JEJU</td>
+             </tr>
+           </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td class="tbl-tab-line"><div align="center">EVENT</div></td>
+            </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">9:00-10:30</div></td>
+              <td colspan="5" class="tbl-left">Best Paper Session - Chair: Slav Petrov (Tamna A)<br />                &nbsp;&nbsp;Bayesian Symbol-Refined Tree Substitution Grammars for Syntactic Parsing<br />            
+              &nbsp;  &nbsp;&nbsp;  — H. Shindo, Y. Miyao, A. Fujino, and M. Nagata <br />
+              &nbsp;&nbsp;String Re-writing Kernel<br />            
+              &nbsp;  &nbsp;&nbsp;  — F. Bu, H. Li, and X. Zhu
+              
+              </td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-16:00</div></td>
+              <td colspan="5" class="tbl-left"><a href="sub03.asp.html#DEMO">Demo</a> (3F lobby)</td>
+            </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+            </tr>
+            <tr>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#4A">4A(R50)</a><BR />The People</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#4B">4B</a><BR />Machine TranslationⅢ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#4C">4C</a><BR />ParsingⅡ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#4D">4D</a><BR />Social Media</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#4E">4E</a><BR />User generated content</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-14:00</div></td>
+              <td colspan="5" class="tbl-left">Lunch break</td>
+              </tr>
+                <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-14:00</div></td>
+              <td colspan="5" class="tbl-left">Student lunch (Ocean view)</td>
+              </tr>
+              
+                <tr>
+                  <td rowspan="2" class="tbl-tab-line"><div align="center">14:00-15:30</div></td>
+                  <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+                  <td valign="top" class="tbl-left"><div align="center">401</div></td>
+                  <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+                  <td valign="top" class="tbl-left"><div align="center">402</div></td>
+                  <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+                  </tr>
+                <tr>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#5A">5A(R50)</a><br />
+                The Contents </div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#5B">5B</a><br />
+               NLP AppsⅠ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#5C">5C</a><br />
+               Machine LearningⅡ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#5D">5D</a><br />
+               MultilingualityⅠ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#5E">5E</a><br />
+               ParsingⅢ</div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">16:00-17:30</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              </tr>
+            <tr>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#6A">6A(R50)</a><br />
+                The Anthology </div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#6B">6B</a><br />
+                Names</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#6C">6C</a><br />
+               Relations</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#6D">6D</a><br />
+              Topics</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#6E">6E</a><br />
+                ParsingⅣ</div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">18:00-</div></td>
+              <td colspan="5" class="tbl-left">Banquet (ShangriLa)</td>
+              </tr>
+          
+           <tr>
+               <td colspan="6" class="stitle-into">&nbsp;</td>
+             </tr>
+             <tr>
+               <td colspan="6"td bgcolor="#DDDDDD" class="stitle-into">Wednesday, July 11 at ICC JEJU</td>
+             </tr>
+           </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td class="tbl-tab-line"><div align="center">EVENT</div></td>
+            </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td class="tbl-tab-line"><div align="center">8:00-9:00</div></td>
+              <td colspan="5" class="tbl-left">Lifetime Achievement Award (Tamna A)</td>
+            </tr>
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">9:00-10:30</div></td>
+              <td colspan="5" class="tbl-left">Invited Talk: <a href="sub01.asp.html">Computational linguistics: Where do we go from here?</a>, by Mark   Johnson (Tamna A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+            </tr>
+              <tr>
+                <td rowspan="2" class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+                <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+                <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+                <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+                <td valign="top" class="tbl-left"><div align="center">401</div></td>
+                <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              </tr>
+              <tr>  
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#7A">7A</a><BR />ParsingⅤ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#7B">7B</a><BR />Machine TranslationⅣ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#7C">7C</a><BR />Relations and events</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#7D">7D</a><BR />DiscourseⅡ</div></td>
+              <td width="17%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#7E">7E</a><BR />Machine LearningⅢ</div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-14:00</div></td>
+              <td colspan="5" class="tbl-left">Lunch break</td>
+              </tr>
+                <tr>
+              <td class="tbl-tab-line"><div align="center">14:00-15:30</div></td>
+              <td colspan="5" class="tbl-left">ACL Business meeting (Tamna A)</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="5" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td rowspan="2" class="tbl-tab-line"><div align="center">16:00-17:20</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla A</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Samda</div></td>
+              <td valign="top" class="tbl-left"><div align="center">Halla B</div></td>
+              <td valign="top" class="tbl-left"><div align="center">402</div></td>
+              <td valign="top" class="tbl-left"><div align="center">401</div></td>
+              </tr>
+            <tr>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#8A">8A</a><br />
+                Parsing and Machine Translation </div></td>
+
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#8B">8B</a><br />
+                MultilingualityⅡ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#8C">8C</a><br />
+               MeaningⅡ</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#8D">8D</a><br />
+              NLP Apps and data</div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#8E">8E</a><br />
+              NLP AppsⅡ</div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">17:30-18:30</div></td>
+              <td colspan="5" class="tbl-left">Closing session (Tamna A)</td>
+              </tr>
+              
+              
+              
+               <tr>
+               <td colspan="6" class="stitle-into">&nbsp;</td>
+             </tr>
+             
+             <tr>
+               <td colspan="6"td bgcolor="#DDDDDD" class="stitle-into">Thursday, July 12 at ICC JEJU</td>
+             </tr>
+                  </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="12%" class="tbl-tab-line"><div align="center">EVENT</div></td>
+              <td width="75%" class="tbl-tab-line"><div align="center">NAME</div></td>
+              <td width="13%" class="tbl-tab-line"><div align="center">LOCATION</div></td>
+            </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl"><tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="https://sites.google.com/site/spsemmrl2012/">W1</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Parsing and Semantic Processing of Morphologically Rich Languages 2012 (SP-Sem-MRL2012)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">401A</div></td>
+          </tr><tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.informatik.uni-bremen.de/smiae/2012/">W2</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Speech and Multimodal Interaction in Assistive Environments (SMIAE 2012)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">401B</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=19944&amp;copyownerid=320">W3</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">The 6th Linguistic Annotation Workshop (The LAW VI)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">301</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://aclweb.org/portal/content/3rd-workshop-computational-approaches-subjectivity-and-sentiment-analysis">W4</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">3rd Workshop on Computational Approaches to Subjectivity and Sentiment Analysis (WASSA2012)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">302</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.cs.ust.hk/~dekai/ssst/">W9</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Sixth Workshop on Syntax, Semantics and Structure in Statistical Translation (SSST-6)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">402A</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.nactem.ac.uk/dssd/index.php">W10</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Detecting Structure in Scholarly Discourse (DSSD)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">402B</div></td>
+          </tr>
+          <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://translit.i2r.a-star.edu.sg/news2012/">W11</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">4th Named Entities Workshop (NEWS2012)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">400</div></td>
+          </tr>
+              </table>
+                        
+                  
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+             
+               <tr>
+                 <td width="99%" class="stitle-into">&nbsp;</td>
+               </tr>
+             
+             <tr>
+                <td colspan="3" Bgcolor="#DDDDDD" class="stitle-into">Friday, July 13 at ICC JEJU</td>
+             </tr>
+                  </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="12%" class="tbl-tab-line"><div align="center">EVENT</div></td>
+              <td width="75%" class="tbl-tab-line"><div align="center">NAME</div></td>
+              <td width="13%" class="tbl-tab-line"><div align="center">LOCATION</div></td>
+            </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=19944&amp;copyownerid=320">W3</a></div></td>
+              <td width="75%" class="tbl-left"><div align="left">The 6th Linguistic Annotation Workshop (The LAW VI)</div></td>
+              <td width="13%" class="tbl-left"><div align="center">301</div></td>
+            </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.clips.ua.ac.be/exprom2012/">W5</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Extra-Propositional Aspects of Meaning in Computational Linguistics (ExProM)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">402A</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://mm2012.weebly.com/">W6</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Multilingual Modeling (MM)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">402B</div></td>
+          </tr>
+            <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.ukp.tu-darmstadt.de/scientific-community/acl-2012-workshop">W7</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Collaboratively Constructed Semantic Resources and their Applications to NLP (The People's Web meets NLP)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">401A</div></td>
+          </tr>
+          <tr>
+            <td width="12%" class="tbl-tab-line"><div align="center"><a href="http://www.textgraphs.org/ws12">W8</a></div></td>
+            <td width="75%" class="tbl-left"><div align="left">Graph-based Methods for Natural Language Processing (TextGraphs-7)</div></td>
+            <td width="13%" class="tbl-left"><div align="center">401B</div></td>
+          </tr>
+              <tr>
+             <td colspan="3"td class="stitle-into">&nbsp;</td>
+           </tr>
+            
+           
+           <tr>
+             <td colspan="3"td bgcolor="#A5D5DA" class="stitle-into">EMNLP-CoNLL 2012 (Thursday, July 12 at ICC JEJU)</td>
+           </tr>
+           </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="112" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">Youngju A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">203</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202B</div></td>
+              </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">9:00-10:30</div></td>
+              <td colspan="4" class="tbl-left">Opening Remarks &amp; Invited Talk: Eric Xing (Youngju A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="4" class="tbl-left">Coffee break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-AM-2A">S1-AM-2A</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-AM-2B">S1-AM-2B</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-AM-2C">S1-AM-2C</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-AM-2D">S1-AM-2D</a></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-14:00</div></td>
+              <td colspan="4" class="tbl-left">Lunch break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">14:00-15:30</div>
+                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-1A">S1-PM-1A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-1B">S1-PM-1B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-1C">S1-PM-1C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-1D">S1-PM-1D</a></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="4" valign="top" class="tbl-left">Coffee break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">16:00-17:30</div>
+                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-2A">S1-PM-2A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-2B">S1-PM-2B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-2C">S1-PM-2C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S1-PM-2D">S1-PM-2D</a></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">18:00-22:00</div></td>
+              <td colspan="4" class="tbl-left"><a href="sub03.asp.html#E-P">EMNLP Poster Session and Reception</a> (3F lobby)</td>
+            </tr>
+            <tr>
+              <td colspan="5"td bgcolor="#FFFFFF" class="stitle-into">&nbsp;</td>
+            </tr>
+            
+           
+           <tr>
+             <td colspan="5"td bgcolor="#A5D5DA" class="stitle-into">EMNLP-CoNLL 2012 (Friday, July 13 at ICC JEJU)</td>
+           </tr>
+           </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="112" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">Youngju A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">203</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202B</div></td>
+              </tr>
+             </table>
+                        
+                  <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+                  </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">9:15-10:30</div></td>
+              <td colspan="4" class="tbl-left">Invited Talk: Patrick Pantel (Youngju A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="4" class="tbl-left">Coffee break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-AM-2A">S2-AM-2A</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-AM-2B">S2-AM-2B</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-AM-2C">S2-AM-2C</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-AM-2D">S2-AM-2D</a></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-13:45</div></td>
+              <td colspan="4" class="tbl-left">Lunch break</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">13:45-14:30</div></td>
+              <td colspan="4" class="tbl-left">SIGDAT and SIGNLL Business Meetings (Youngju A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">14:30-15:30</div>                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-1A">S2-PM-1A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-1B">S2-PM-1B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-1C">S2-PM-1C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-1D">S2-PM-1D</a></div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="4" valign="top" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">16:00-17:30</div>                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-2A">S2-PM-2A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-2B">S2-PM-2B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-2C">S2-PM-2C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S2-PM-2D">S2-PM-2D</a></div></td>
+            </tr>
+            <tr>
+              <td colspan="5" class="stitle-into">&nbsp;</td>
+            </tr>
+             
+             <tr>
+               <td colspan="5"td bgcolor="#A5D5DA" class="stitle-into">EMNLP-CoNLL 2012 (Saturday, July 14 at ICC JEJU)</td>
+             </tr>
+                  </table>
+                
+             
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                  <tr>
+                          <td> </td>
+              </tr>
+            </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="112" class="tbl-tab-line"><div align="center">TIME</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">Youngju A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">203</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202A</div></td>
+              <td width="159.5" class="tbl-tab-line"><div align="center">202B</div></td>
+              </tr>
+            </table>
+                        
+            <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+                        <tr>
+                          <td> </td>
+                    </tr>
+            </table>
+                      
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+            <tr>
+              <td width="15%" class="tbl-tab-line"><div align="center">9:00-10:30</div></td>
+              <td colspan="4" class="tbl-left">Plenary Session (Youngju A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">10:30-11:00</div></td>
+              <td colspan="4" class="tbl-left">Coffee break</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">11:00-12:30</div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-AM-2A">S3-AM-2A</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-AM-2B">S3-AM-2B</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-AM-2C">S3-AM-2C</a></div></td>
+              <td width="21%" valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-AM-2D">S3-AM-2D</a></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">12:30-13:45</div></td>
+              <td colspan="4" class="tbl-left">Lunch break</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">13:45-14:30</div></td>
+              <td colspan="4" class="tbl-left">SIGDAT and SIGNLL Business Meetings (Youngju A)</td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">14:30-15:30</div>                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-1A">S3-PM-1A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-1B">S3-PM-1B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-1C">S3-PM-1C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-1D">S3-PM-1D</a></div></td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">15:30-16:00</div></td>
+              <td colspan="4" valign="top" class="tbl-left">Coffee break</td>
+              </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">16:00-17:30</div>                <div align="center"></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-2A">S3-PM-2A</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-2B">S3-PM-2B</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"><a href="sub03.asp.html#S3-PM-2C">S3-PM-2C</a></div></td>
+              <td valign="top" class="tbl-left"><div align="center"></div></td>
+            </tr>
+            <tr>
+              <td class="tbl-tab-line"><div align="center">17:30-17:45</div></td>
+              <td colspan="4" valign="top" class="tbl-left">Closing Remarks (Youngju A)</td>
+              </tr>
+            <tr>
+              <td colspan="5" class="stitle-into">&nbsp;</td>
+            </tr>
+            
+            
+            
+            
+            </table>
+                      
+                        
+                  
+          <tr>
+                          <td> </td>
+        </tr>
+      </table>
+
+                      
+          <table width="92%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+              
+          
+          
+          
+             <tr>
+                      <td class="stitle-into"><a name="1A"><strong>Session 1A: (July 9, 11:00 - 12:30) Machine Translation (Chair: David Chiang)</strong></a></td>
+            </tr>
+      </table>           <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+             <td class="tbl-left"><u><em>Learning to Translate with Multiple Objectives</em></u><BR  />
+                Kevin Duh, Katsuhito Sudoh, Xianchao Wu, Hajime Tsukada and Masaaki Nagata
+              </div></td>
+            </tr>
+            <tr>
+             <td class="tbl-left"><u><em>Joint Feature Selection in Distributed Stochastic Learning for Large-Scale Discriminative Training in SMT</em></u><br  />
+Patrick Simianer, Stefan Riezler and Chris Dyer</td>
+            </tr>
+            <tr>
+              <td class="tbl-left"><em><u>Prediction of Learning Curves in Machine Translation</u></em><br  />
+Prasanth Kolachina, Nicola Cancedda, Marc Dymetman and Sriram Venkatapathy</td>
+            </tr>
+            <tr>
+              <td class="stitle-into">&nbsp;</td>
+            </tr>
+          
+          
+           <tr>
+                      <td width="100%" class="stitle-into"><a name="1B"><strong>Session 1B: (July 9, 11:00 - 12:30) Speech (Chair: Sanjeev Khudanpur)</strong></a></td>
+            </tr>
+      </table>           <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td class="tbl-left"><u><em>Probabilistic Integration of Partial Lexical Information for Noise Robust Haptic Voice Recognition</em></u><BR  />
+                Khe Chai Sim
+              </div></td>
+            </tr>
+            <tr>
+             <td class="tbl-left"><u><em>A Nonparametric Bayesian Approach to Acoustic Model Discovery</em></u><br  />
+Chia-ying Lee and James Glass </td>
+            </tr>
+            <tr>
+           <td class="tbl-left"><em><u>Automated Essay Scoring Based on Finite State Transducer: towards ASR Transcription of Oral English Speech
+              </u></em><br  />
+Xingyuan Peng, Dengfeng Ke and Bo Xu</td>
+            </tr>
+            
+       <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+          
+          <tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="1C">
+  
+  <strong>Session 1C: (July 9, 11:00 - 12:30) Discourse (Chair: Bonnie Webber)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Text-level Discourse Parsing with Rich Linguistic Features
+  
+  </em></u><BR  />
+  
+  Vanessa Wei Feng and Graeme Hirst
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+PDTB-style Discourse Annotation of Chinese Text
+
+
+</em></u><br  />
+
+Yuping Zhou and Nianwen Xue</td></tr><tr><td class="tbl-left"><em><u>
+
+SITS: A Hierarchical Nonparametric Model using Speaker Identity for Topic Segmentation in Multiparty Conversations
+
+
+</u></em><br  />
+
+Viet-An Nguyen, Jordan Boyd-Graber and Philip Resnik
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="1D">
+  
+  <strong>Session 1D: (July 9, 11:00 - 12:30) Time (Chair: Jochen Leidner)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Extracting Narrative Timelines as Temporal Dependency Structures
+  
+  </em></u><BR  />
+  
+  Oleksandr Kolomiyets, Steven Bethard and Marie-Francine Moens
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Labeling Documents with Timestamps: Learning from their Time Expressions
+
+</em></u><br  />
+
+Nathanael Chambers </td></tr><tr><td class="tbl-left"><em><u>
+
+Temporally Anchored Relation Extraction
+
+</u></em><br  />
+
+Guillermo Garrido, Anselmo Penas, Bernardo Cabaleiro and Alvaro Rodrigo
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="1E">
+  
+  <strong>Session 1E: (July 9, 11:00 - 12:30) Meaning (Chair: Alessandro Moschitti)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Efficient Tree-based Approximation for Entailment Graph Learning
+  
+  </em></u><BR  />
+  
+  Jonathan Berant, Ido Dagan, Meni Adler and Jacob Goldberger
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Learning High-Level Planning from Text
+
+</em></u><br  />
+
+S.R.K. Branavan, Nate Kushman, Tao Lei and Regina Barzilay</td></tr><tr><td class="tbl-left"><em><u>
+
+Distributional Semantics in Technicolor
+
+</u></em><br  />
+
+Elia Bruni, Gemma Boleda, Marco Baroni and Nam Khanh Tran
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="2A">
+  
+  <strong>Session 2A: (July 9, 14:00 - 15:30) Machine Translation (Chair: Kevin Duh)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  A Class-Based Agreement Model for Generating Accurately Inflected Translations
+  
+  </em></u><BR  />
+  
+  Spence Green and John DeNero
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Deciphering Foreign Language by Combining Language Models and Context Vectors
+
+</em></u><br  />
+
+Malte Nuhn, Arne Mauser and Hermann Ney </td></tr><tr><td class="tbl-left"><em><u>
+
+Machine Translation without Words through Substring Alignment
+
+</u></em><br  />
+
+Graham Neubig, Taro Watanabe, Shinsuke Mori and Tatsuya Kawahara
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="2B">
+  
+  <strong>Session 2B: (July 9, 14:00 - 15:30) Speech (Chair: Khe Chai Sim)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Fast Syntactic Analysis for Statistical Language Modeling via Substructure Sharing and Uptraining
+  
+  </em></u><BR  />
+  
+  Ariya Rastrow, Mark Dredze and Sanjeev Khudanpur
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Bootstrapping a Unified Model of Lexical and Phonetic Acquisition
+
+</em></u><br  />
+
+Micha Elsner, Sharon Goldwater and Jacob Eisenstein </td></tr><tr><td class="tbl-left"><em><u>
+
+Discriminative Pronunciation Modeling: A Large-Margin, Feature-Rich Approach
+
+</u></em><br  />
+
+Hao Tang, Joseph Keshet and Karen Livescu
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="2C">
+  
+  <strong>Session 2C: (July 9, 14:00 - 15:30) Parsing (Chair: Dominick Ng)</strong></a></div></td></tr></table>     
+        
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>Discriminative Strategies to Integrate Multiword Expression Recognition and Parsing
+  
+  </em></u><BR />
+  
+  Matthieu Constant, Anthony Sigogne and Patrick Watrin
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Utilizing Dependency Language Models for Graph-based Dependency Parsing Models
+
+</em></u><br  />
+
+Wenliang Chen, Min Zhang and Haizhou Li</td></tr><tr><td class="tbl-left"><em><u>
+
+Spectral Learning of Latent-Variable PCFGs
+
+</u></em><br  />
+
+Shay B. Cohen, Karl Stratos, Michael Collins, Dean P. Foster and Lyle Ungar
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="2D">
+  
+  <strong>Session 2D: (July 9, 14:00 - 15:30) Chinese lexical processing (Chair: Jun Hatori)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Reducing Approximation and Estimation Errors for Chinese Lexical Processing with Heterogeneous Annotations
+  
+  </em></u><BR  />
+  
+  Weiwei Sun and Xiaojun Wan
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Capturing Paradigmatic and Syntagmatic Lexical Relations: Towards Accurate Chinese Part-of-Speech Tagging
+
+</em></u><br  />
+
+Weiwei Sun and Hans Uszkoreit </td></tr><tr><td class="tbl-left"><em><u>
+
+Fast Online Training with Frequency-Adaptive Learning Rates for Chinese Word Segmentation and New Word Detection
+
+</u></em><br  />
+
+Xu Sun, Houfeng Wang and Wenjie Li
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="2E">
+  
+  <strong>Session 2E: (July 9, 14:00 - 15:30) Lexical semantics (Chair: Lillian Lee)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Verb Classification using Distributional Similarity in Syntactic and Semantic Structures
+  
+  </em></u><BR  />
+  
+  Danilo Croce, Alessandro Moschitti, Roberto Basili and Martha Palmer
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Word Sense Disambiguation Improves Information Retrieval
+
+</em></u><br  />
+
+Zhi Zhong and Hwee Tou Ng </td></tr><tr><td class="tbl-left"><em><u>
+
+Efficient Search for Transformation-based Inference
+
+</u></em><br  />
+
+Asher Stern, Roni Stern, Ido Dagan and Ariel Felner
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="3A">
+  
+  <strong>Session 3A: (July 9, 16:00 - 17:30) Machine Translation (Chair: Spence Green) </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Maximum Expected BLEU Training of Phrase and Lexicon Translation Models
+  
+  </em></u><BR  />
+  
+  Xiaodong He and Li Deng
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Learning Translation Consensus with Structured Label Propagation
+
+</em></u><br  />
+
+Shujie Liu, Chi-Ho Li, Mu Li and Ming Zhou </td></tr><tr><td class="tbl-left"><em><u>
+
+Smaller Alignment Models for Better Translations: Unsupervised Word Alignment with the l0-norm
+
+</u></em><br  />
+
+Ashish Vaswani, Liang Huang and David Chiang
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="3B">
+  
+  <strong>Session 3B: (July 9, 16:00 - 17:30) Aspect (Chair: Jing Jiang)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Modeling Review Comments
+  
+  </em></u><BR  />
+  
+  Arjun Mukherjee and Bing Liu
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Joint Model for Discovery of Aspects in Utterances
+
+</em></u><br  />
+
+Asli Celikyilmaz and Dilek Hakkani-Tur</td></tr><tr><td class="tbl-left"><em><u>
+
+Aspect Extraction through Semi-Supervised Modeling
+
+</u></em><br  />
+
+Arjun Mukherjee and Bing Liu
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="3C">
+  
+  <strong>Session 3C: (July 9, 16:00 - 17:30) Generation and Machine Reading (Chair: Kristian Woodsend)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Learning to "Read Between the Lines" using Bayesian Logic Programs
+  
+  </em></u><BR  />
+  
+  Sindhu Raghavan, Raymond Mooney and Hyeonseo Ku
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Collective Generation of Natural Image Descriptions
+
+</em></u><br  />
+
+Polina Kuznetsova, Vicente Ordonez, Alexander Berg, Tamara Berg and Yejin Choi </td></tr><tr><td class="tbl-left"><em><u>
+
+Concept-to-text Generation via Discriminative Reranking
+
+</u></em><br  />
+
+Ioannis Konstas and Mirella Lapata
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="3D">
+  
+  <strong>Session 3D: (July 9, 16:00 - 17:30) Dialogue and Discourse (Chair: Michael Strube)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  A Discriminative Hierarchical Model for Fast Coreference at Large Scale
+  
+  </em></u><BR  />
+  
+  Michael Wick, Sameer Singh and Andrew McCallum
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Coreference Semantics from Web Features
+
+</em></u><br  />
+
+Mohit Bansal and Dan Klein </td></tr><tr><td class="tbl-left"><em><u>
+
+Subgroup Detection in Ideological Discussions
+
+</u></em><br  />
+
+Amjad Abu-Jbara, Pradeep Dasigi, Mona Diab and Dragomir Radev
+
+</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="3E">
+  
+  <strong>Session 3E: (July 9, 16:00 - 17:30) Lexicon (Chair: Hwee Tou Ng)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Cross-Domain Co-Extraction of Sentiment and Topic Lexicons
+  
+  </em></u><BR  />
+  
+  Fangtao Li, Sinno Jialin Pan, Ou Jin, Qiang Yang and Xiaoyan Zhu
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Learning Syntactic Verb Frames using Graphical Models
+
+</em></u><br  />
+
+Thomas Lippincott, Anna Korhonen and Diarmuid O Seaghdha</td></tr><tr><td class="tbl-left"><em><u>
+
+Fast Online Lexicon Learning for Grounded Language Acquisition
+
+</u></em><br  />
+
+David Chen</td></tr><td colspan="2" class="stitle-into">&nbsp;</td>
+          
+          
+             <tr>
+                      <td colspan="2" class="stitle-into"><div align="left"><a name="P-L"><strong>Poster Session (July 9, 18:00 - 20:30) - Long papers</strong></a></div></td>
+        </tr>
+      </table>         <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="9%" class="tbl-right"><div align="center">L-1</div></td>
+              <td width="91%" class="tbl-left"><em><u>Chinese Comma Disambiguation for Discourse Analysis</u></em><BR />
+Yaqin Yang and Nianwen Xue</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-2</div></td>
+              <td class="tbl-left"><u><em>Collective Classification for Fine-grained Information Status</em></u><BR />
+Katja Markert, Yufang Hou and Michael Strube
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-3</div></td>
+              <td class="tbl-left"><em><u>Structuring E-Commerce Inventory</u></em><BR />
+Karin Mauge, Khash Rohanimanesh and Jean-David Ruvini
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-4</div></td>
+              <td class="tbl-left"><em><u>Named Entity Disambiguation in Streaming Data</u></em><BR />
+Alexandre Davis, Adriano Veloso, Altigran Soares, Alberto Laender and Wagner Meira Jr.
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-5</div></td>
+              <td class="tbl-left"><em><u>Big Data versus the Crowd: Looking for Relationships in All the Right Places</u></em><BR />
+Ce Zhang, Feng Niu, Christopher Re and Jude Shavlik
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-6</div></td>
+              <td class="tbl-left"><em><u>Automatic Event Extraction with Structured Preference Modeling</u></em><BR />
+Wei Lu and Dan Roth
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-7</div></td>
+              <td class="tbl-left"><em><u>Discriminative Learning for Joint Template Filling</u></em><BR />
+Einat Minkov and Luke Zettlemoyer
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-8</div></td>
+              <td class="tbl-left"><em><u>Classifying French Verbs Using French and English Lexical Resources</u></em><BR />
+Ingrid Falk, Claire Gardent and Jean-Charles Lamirel
+</td>
+            </tr>
+                       <tr>
+                         <td class="tbl-right"><div align="center">L-9</div></td>
+                         <td class="tbl-left"><em><u>Modeling Sentences in the Latent Space</u></em><BR />
+Weiwei Guo and Mona Diab
+</td>
+                    </tr>           <tr>
+                      <td class="tbl-right"><div align="center">L-10</div></td>
+                      <td class="tbl-left"><em><u>Improving Word Representations via Global Context and Multiple Word Prototypes</u></em><BR />
+Eric Huang, Richard Socher, Christopher Manning and Andrew Ng
+</td>
+                      </tr>           <tr>
+              <td class="tbl-right"><div align="center">L-11</div></td>
+              <td class="tbl-left"><em><u>Exploiting Social Information in Grounded Language Learning via Grammatical Reduction</u></em><BR />
+Mark Johnson, Katherine Demuth and Michael Frank
+</td>
+            </tr>           <tr>
+              <td class="tbl-right"><div align="center">L-12</div></td>
+              <td class="tbl-left"><em><u>You Had Me at Hello: How Phrasing Affects Memorability</u></em><BR />
+Cristian Danescu-Niculescu-Mizil, Justin Cheng, Jon Kleinberg and Lillian Lee
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-13</div></td>
+              <td class="tbl-left"><em><u>Modeling the Translation of Predicate-Argument Structure for SMT</u></em><BR />
+Deyi Xiong, Min Zhang and Haizhou Li
+/td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-14</div></td>
+              <td class="tbl-left"><em><u>A Ranking-based Approach to Word Reordering for Statistical Machine Translation</u></em><BR />
+Nan Yang, Mu Li, Dongdong Zhang and Nenghai Yu
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-15</div></td>
+              <td class="tbl-left"><em><u>Character-Level Machine Translation Evaluation for Languages with Ambiguous Word Boundaries</u></em><BR />
+Chang Liu and Hwee Tou Ng
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-16</div></td>
+              <td class="tbl-left"><em><u>PORT: a Precision-Order-Recall MT Evaluation Metric for Tuning</u></em><BR />
+Boxing Chen, Roland Kuhn and Samuel Larkin
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-17</div></td>
+              <td class="tbl-left"><em><u>Mixing Multiple Translation Models in Statistical Machine Translation</u></em><BR />
+Majid Razmara, George Foster, Baskaran Sankaran and Anoop Sarkar
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-18</div></td>
+              <td class="tbl-left"><em><u>Hierarchical Chunk-to-String Translation</u></em><BR />
+Yang Feng, Dongdong Zhang, Mu Li and Qun Liu
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-19</div></td>
+              <td class="tbl-left"><em><u>Large-Scale Syntactic Language Modeling with Treelets</u></em><BR />
+Adam Pauls and Dan Klein
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-20</div></td>
+              <td class="tbl-left"><em><u>Text Segmentation by Language Using Minimum Description Length</u></em><BR />
+Hiroshi Yamaguchi and Kumiko Tanaka-Ishii
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-21</div></td>
+              <td class="tbl-left"><em><u>Improve SMT Quality with Automatically Extracted Paraphrase Rules</u></em><BR />
+Wei He, Hua Wu, Haifeng Wang and Ting Liu
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-22</div></td>
+              <td class="tbl-left"><em><u>Ecological Evaluation of Persuasive Messages Using Google AdWords</u></em><BR />
+Marco Guerini, Carlo Strapparava and Oliviero Stock
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-23</div></td>
+              <td class="tbl-left"><em><u>Polarity Consistency Checking for Sentiment Dictionaries</u></em><BR />
+Eduard Dragut, Hong Wang, Clement Yu, Prasad Sistla and Weiyi Meng
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-24</div></td>
+              <td class="tbl-left"><em><u>Combining Coherence Models and Machine Translation Evaluation Metrics for Summarization</u></em><BR />Evaluation
+Ziheng Lin, Chang Liu, Hwee Tou Ng and Min-Yen Kan
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-25</div></td>
+              <td class="tbl-left"><em><u>Sentence Simplification by Monolingual Machine Translation</u></em><BR />
+Sander Wubben, Antal van den Bosch and Emiel Krahmer
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-26</div></td>
+              <td class="tbl-left"><em><u>A Cost Sensitive Part-of-Speech Tagging: Differentiating Serious Errors from Minor Errors</u></em><BR />
+Hyun-Je Song, Jeong-Woo Son, Tae-Gil Noh, Seong-Bae Park and Sang-Jo Lee
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-27</div></td>
+              <td class="tbl-left"><em><u>A Broad-Coverage Normalization System for Social Media Language</u></em><BR />
+Fei Liu, Fuliang Weng and Xiao Jiang
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">L-28</div></td>
+              <td class="tbl-left"><em><u>Incremental Joint Approach to Word Segmentation, POS Tagging, and Dependency Parsing in Chinese</u></em><BR />
+Jun Hatori, Takuya Matsuzaki, Yusuke Miyao and Jun'ichi Tsujii
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">L-29</div></td>
+              <td class="tbl-left"><em><u>Exploring Deterministic Constraints: from a Constrained English POS Tagger to an Efficient ILP Solution to Chinese Word Segmentation</u></em><BR />
+                Qiuye Zhao and Mitch Marcus
+  </td>
+            </tr>
+            
+        <tr>
+               <td colspan=2 class="stitle-into">&nbsp;</td>
+        </tr>
+          
+             <tr>
+                      <td colspan=2 class="stitle-into"><a name="P-S"><strong>Poster Session (July 9, 18:00 - 20:30) - Short papers</strong></a></td>
+        </tr>
+      </table>              <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+                                 <tr>
+              <td width="9%" class="tbl-right"><div align="center">S-1</div></td>
+              <td width="91%" class="tbl-left"><em><u>Movie-DiC: a Movie Dialogue Corpus for Research and Development</u></em><BR />
+Rafael E. Banchs</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-2</div></td>
+              <td class="tbl-left"><u><em>Combining Textual Entailment and Argumentation Theory for Supporting Online Debates Interactions</em></u><BR />
+Elena Cabrio and Serena Villata
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-3</div></td>
+              <td class="tbl-left"><em><u>Towards the Unsupervised Acquisition of Discourse Relations</u></em><BR />
+Christian Chiarcos
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-4</div></td>
+              <td class="tbl-left"><em><u>Arabic Retrieval Revisited: Morphological Hole Filling</u></em><BR />
+Kareem Darwish and Ahmed Ali
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-5</div></td>
+              <td class="tbl-left"><em><u>Extracting and modeling durations for habits and events from Twitter</u></em><BR />
+Jennifer Williams and Graham Katz
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-6</div></td>
+              <td class="tbl-left"><em><u>Event Linking: Grounding Event Reference in a News Archive</u></em><BR />
+Joel Nothman, Matthew Honnibal, Ben Hachey and James R. Curran
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-7</div></td>
+              <td class="tbl-left"><em><u>Coupling Label Propagation and Constraints for Temporal Fact Extraction</u></em><BR />
+Yafang Wang, Maximilian Dylla, Marc Spaniol and Gerhard Weikum
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-8</div></td>
+              <td class="tbl-left"><em><u>Using Search-Logs to Improve Query Tagging</u></em><BR />
+Kuzman Ganchev, Keith Hall, Ryan McDonald and Slav Petrov
+</td>
+            </tr>
+                       <tr>
+                         <td class="tbl-right"><div align="center">S-9</div></td>
+                         <td class="tbl-left"><em><u>Toward Automatically Assembling Hittite-Language Cuneiform Tablet Fragments into Larger Texts</u></em><BR />
+Stephen Tyndall
+</td>
+                    </tr>           <tr>
+                      <td class="tbl-right"><div align="center">S-10</div></td>
+                      <td class="tbl-left"><em><u>A Corpus of Textual Revisions in Second Language Writing</u></em><BR />
+John Lee and Jonathan Webster
+</td>
+                      </tr>           <tr>
+              <td class="tbl-right"><div align="center">S-11</div></td>
+              <td class="tbl-left"><em><u>Coarse Lexical Semantic Annotation with Supersenses: An Arabic Case Study</u></em><BR />
+Nathan Schneider, Behrang Mohit, Kemal Oflazer and Noah A. Smith
+</td>
+            </tr>           <tr>
+              <td class="tbl-right"><div align="center">S-12</div></td>
+              <td class="tbl-left"><em><u>Word Epoch Disambiguation: Finding How Words Change Over Time</u></em><BR />
+Rada Mihalcea and Vivi Nastase
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-13</div></td>
+              <td class="tbl-left"><em><u>Authorship Attribution with Author-aware Topic Models</u></em><BR />
+Yanir Seroussi, Fabian Bohnert and Ingrid Zukerman
+/td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-14</div></td>
+              <td class="tbl-left"><em><u>Information-theoretic Multi-view Domain Adaptation</u></em><BR />
+Pei Yang, Wei Gao, Qi Tan and Kam-Fai Wong
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-15</div></td>
+              <td class="tbl-left"><em><u>Efficient Tree-Based Topic Modeling</u></em><BR />
+Yuening Hu and Jordan Boyd-Graber
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-16</div></td>
+              <td class="tbl-left"><em><u>Learning Better Rule Extraction with Translation Span Alignment</u></em><BR />
+Jingbo Zhu, Tong Xiao and Chunliang Zhang
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-17</div></td>
+              <td class="tbl-left"><em><u>Enhancing Statistical Machine Translation with Character Alignment</u></em><BR />
+Ning Xi, Guangchao Tang, Xinyu Dai, Shujian Huang and Jiajun Chen
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-18</div></td>
+              <td class="tbl-left"><em><u>Translation Model Size Reduction for Hierarchical Phrase-based Statistical Machine Translation</u></em><BR />
+Seung-Wook Lee, Dongdong Zhang, Mu Li, Ming Zhou and Hae-Chang Rim
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-19</div></td>
+              <td class="tbl-left"><em><u>Heuristic Cube Pruning in Linear Time</u></em><BR />
+Andrea Gesmundo, Giorgio Satta and James Henderson
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-20</div></td>
+              <td class="tbl-left"><em><u>Combining Word-Level and Character-Level Models for Machine Translation Between Closely-Related Languages</u></em><BR />
+Preslav Nakov and Jorg Tiedemann
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-21</div></td>
+              <td class="tbl-left"><em><u>Improving the IBM Alignment Models Using Variational Bayes</u></em><BR />
+Darcey Riley and Daniel Gildea
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-22</div></td>
+              <td class="tbl-left"><em><u>Post-ordering by Parsing for Japanese-English Statistical Machine Translation</u></em><BR />
+Isao Goto, Masao Utiyama and Eiichiro Sumita
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-23</div></td>
+              <td class="tbl-left"><em><u>An Exploration of Forest-to-String Translation: Does Translation Help or Hurt Parsing?</u></em><BR />
+Hui Zhang and David Chiang
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-24</div></td>
+              <td class="tbl-left"><em><u>Unsupervised Morphology Rivals Supervised Morphology for Arabic MT</u></em><BR />                David Stallard, Jacob Devlin, Michael Kayser, Yoong Keok Lee and Regina Barzilay </td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-25</div></td>
+              <td class="tbl-left"><em><u>A Meta Learning Approach to Grammatical Error Correction</u></em><BR />
+Hongsuck Seo, Jonghoon Lee, Seokhwan Kim, Kyusong Lee, Sechun Kang and Gary Geunbae Lee
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-26</div></td>
+              <td class="tbl-left"><em><u>Fine Granular Aspect Analysis using Latent Structural Models</u></em><BR />
+Lei Fang and Minlie Huang
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-27</div></td>
+              <td class="tbl-left"><em><u>Identifying High-Impact Sub-Structures for Convolution Kernels in Document-level Sentiment Classification</u></em><BR />
+Zhaopeng Tu, Yifan He, Jennifer Foster, Josef van Genabith, Qun Liu and Shouxun Lin
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-28</div></td>
+              <td class="tbl-left"><em><u>Exploiting Latent Information to Predict Diffusions of Novel Topics on Social Networks</u></em><BR />
+Tsung-Ting Kuo, San-Chuan Hung, Wei-Shih Lin, Nanyun Peng, Shou-De Lin and Wei-Fen Lin
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">S-29</div></td>
+              <td class="tbl-left"><em><u>Sentence Compression with Semantic Role Constraints</u></em><BR />
+Katsumasa Yoshikawa, Ryu Iida, Tsutomu Hirao and Manabu Okumura
+  </td>
+
+
+ <tr>
+              <td class="tbl-right"><div align="center">S-30</div></td>
+              <td class="tbl-left"><em><u>Fully Abstractive Approach to Guided Summarization</u></em><BR />
+Pierre-Etienne Genest and Guy Lapalme
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-31</div></td>
+              <td class="tbl-left"><em><u>Assessing the Effect of Inconsistent Assessors on Summarization Evaluation</u></em><BR />
+Karolina Owczarzak, Peter A. Rankel, Hoa Trang Dang and John M. Conroy
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-32</div></td>
+              <td class="tbl-left"><em><u>Fast and Robust Part-of-Speech Tagging Using Dynamic Model Selection</u></em><BR />
+Jinho D. Choi and Martha Palmer
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-33</div></td>
+              <td class="tbl-left"><em><u>Lemmatisation as a Tagging Task</u></em><BR />
+Andrea Gesmundo and Tanja Samardzic
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-34</div></td>
+              <td class="tbl-left"><em><u>How Are Spelling Errors Generated and Corrected? A Study of Corrected and Uncorrected Spelling Errors Using Keystroke Logs</u></em><BR />                Yukino Baba and Hisami Suzuki </td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-35</div></td>
+              <td class="tbl-left"><em><u>Tokenization: Returning to a Long Solved Problem - A Survey, Contrastive Experiment, Recommendations, and Toolkit -</u></em><BR />
+Rebecca Dridan and Stephan Oepen
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-36</div></td>
+              <td class="tbl-left"><em><u>Unsupervized Word Segmentation: the Case for Mandarin Chinese</u></em><BR />
+Pierre Magistry and Benoit Sagot
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">S-37</div></td>
+              <td class="tbl-left"><em><u>Grammar Error Correction Using Pseudo-Error Sentences and Domain Adaptation</u></em><BR />
+Kenji Imamura, Kuniko Saito, Kugatsu Sadamitsu and Hitoshi Nishikawa
+</td>
+
+
+
+</tr>
+            
+             <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+          
+             <tr>
+                      <td colspan="2" class="stitle-into"><a name="P-SRW"><strong>Poster Session (July 9, 18:00 - 20:30) - Student Research Workshop</strong></a></td>
+        </tr>
+      </table>              <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="9%" class="tbl-right"><div align="center">SRW-1</div></td>
+              <td width="91%" class="tbl-left"><em><u>A Broad Evaluation of Techniques for Automatic Acquisition of Multiword Expressions</u></em><BR />
+Carlos Ramisch, Vitor De Araujo and Aline Villavicencio</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-2</div></td>
+              <td class="tbl-left"><u><em>Detecting Power Relations from Written Dialog</em></u><BR />
+Vinodkumar Prabhakaran
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-3</div></td>
+              <td class="tbl-left"><em><u>Active Learning with Transfer Learning</u></em><BR />
+Chunyong Luo, Yangsheng Ji, Xinyu Dai and Jiajun Chen
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-4</div></td>
+              <td class="tbl-left"><em><u>Query classification using topic models and support vector machine</u></em><BR />
+Dieu-Thu Le and Raffaella Bernardi
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-5</div></td>
+              <td class="tbl-left"><em><u>Evaluating Unsupervised Ensembles when applied to Word Sense Induction</u></em>
+              <BR />
+Keith Stevens
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-6</div></td>
+              <td class="tbl-left"><em><u>Topic Extraction based on Prior Knowledge obtained from Target Documents</u></em><BR />
+Kayo Tatsukawa
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-7</div></td>
+              <td class="tbl-left"><em><u>TopicTiling: A Text Segmentation Algorithm based on LDA</u></em><BR />
+Martin Riedl and Chris Biemann
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">SRW-8</div></td>
+              <td class="tbl-left"><em><u>Domain Adaptation of a Dependency Parser with a Class-Class Selectional Preference Model</u></em><BR />
+Raphael Cohen, Yoav Goldberg and Michael Elhadad
+</td>
+            </tr>
+                       <tr>
+                         <td class="tbl-right"><div align="center">SRW-9</div></td>
+                         <td class="tbl-left"><em><u>Extracting fine-grained durations for verbs from Twitter</u></em><BR />
+Jennifer Williams
+</td>
+                    </tr>           <tr>
+                      <td class="tbl-right"><div align="center">SRW-10</div></td>
+                      <td class="tbl-left"><em><u>Discourse Structure in Simultaneous Spoken Turkish</u></em><BR />
+Isin Demirsahin
+</td>
+                      </tr>           <tr>
+              <td class="tbl-right"><div align="center">SRW-11</div></td>
+              <td class="tbl-left"><em><u>A Generic Framework for Multiword Expressions Treatment: from Acquisition to Applications
+</u></em><BR />
+Carlos Ramisch
+</td>
+            </tr>           <tr>
+              <td class="tbl-right"><div align="center">SRW-12</div></td>
+              <td class="tbl-left"><em><u>Towards Automatic Construction of Knowledge Bases from Chinese Online Resources</u></em><BR />
+Liwei Chen, Yansong Feng, Yidong Chen, Lei Zou and Dongyan Zhao
+</td>
+            </tr>
+            
+            
+             <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+          
+             <tr>
+                      <td colspan="2" class="stitle-into"><a name="DEMO"><strong>System Demonstrations  (July 10, 10:30 - 16:00)</strong></a></td>
+        </tr>
+      </table>              <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="9%" class="tbl-right"><div align="center">D-01</div></td>
+              <td width="91%" class="tbl-left"><em><u>Applications of GPC Rules and Character Structures in Games for Learning Chinese Characters</u></em><BR />
+Wei-Jie Huang, Chia-Ru Chou, Yu-Lin Tzeng, Chia-Ying Lee and Chao-Lin Liu</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-02</div></td>
+              <td class="tbl-left"><u><em>Specifying Viewpoint and Information Need with Affective Metaphors: A System Demonstration of the Metaphor-Magnet Web App/Service</em></u><BR />
+Tony Veale and Guofu Li
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-03</div></td>
+              <td class="tbl-left"><em><u>Social Event Radar: A Bilingual Context Mining and Sentiment Analysis Summarization System </u></em><br />
+                Wen-Tai Hsieh, Chen-Ming Wu, Tsun Ku and Seng-cho T. Chou </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-04</div></td>
+              <td class="tbl-left"><em><u>UWN: A Large Multilingual Lexical Knowledge Base</u></em><br />
+                Gerard de Melo and Gerhard Weikum </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-05</div></td>
+              <td class="tbl-left"><em><u>langid.py: An Off-the-shelf Language Identification Tool</u></em>
+                <BR />
+                Marco Lui and Timothy Baldwin
+  </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-06</div></td>
+              <td class="tbl-left"><em><u>Personalized Normalization for a Multilingual Chat System</u></em><BR />
+Ai Ti Aw and Lian Hau Lee
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-07</div></td>
+              <td class="tbl-left"><em><u>A Graphical Interface for MT Evaluation and Error Analysis</u></em><br />
+                Meritxell Gonzàlez, Jesús Giménez and Lluís Màrquez </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-08</div></td>
+              <td class="tbl-left"><em><u>LetsMT!: Cloud-Based Platform for Do-It-Yourself Machine Translation</u></em><BR />
+                Andrejs Vasiļjevs, Raivis Skadiļš and Jörg Tiedemann
+  </td>
+            </tr>
+                       <tr>
+                         <td class="tbl-right"><div align="center">D-09</div></td>
+                         <td class="tbl-left"><em><u>A Web-based Evaluation Framework for Spatial Instruction-Giving Systems</u></em><BR />
+Srinivasan Janarthanam, Oliver Lemon and Xingkun Liu
+</td>
+                    </tr>           <tr>
+                      <td class="tbl-right"><div align="center">D-10</div></td>
+                      <td class="tbl-left"><em><u>DOMCAT: A Bilingual Concordancer for Domain-Specific Computer Assisted Translation</u></em><BR />
+Ming-Hong Bai, Yu-Ming Hsieh, Keh-Jiann Chen and Jason S. Chang
+</td>
+                      </tr>           <tr>
+              <td class="tbl-right"><div align="center">D-11</div></td>
+              <td class="tbl-left"><em><u>The OpenGrm open-source finite-state grammar software libraries
+</u></em><BR />
+Brian Roark, Richard Sproat, Cyril Allauzen, Michael Riley, Jeffrey Sorensen and Terry Tai
+</td>
+            </tr>           <tr>
+              <td class="tbl-right"><div align="center">D-12</div></td>
+              <td class="tbl-left"><em><u>Multilingual WSD with Just a Few Lines of Code: the BabelNet API</u></em><BR />
+Roberto Navigli and Simone Paolo Ponzetto
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-13</div></td>
+              <td class="tbl-left"><em><u>BIUTEE: A Modular Open-Source System for Recognizing Textual Entailment
+</u></em><BR />
+Asher Stern and Ido Dagan
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-14</div></td>
+              <td class="tbl-left"><em><u>Entailment-based Text Exploration with Application to the Health-care Domain
+</u></em><BR />
+Meni Adler, Jonathan Berant and Ido Dagan
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-15</div></td>
+              <td class="tbl-left"><em><u>CSNIPER - Annotation-by-query for Non-canonical Constructions in Large Corpora</u></em><BR />
+Richard Eckart de Castilho, Sabine Bartsch and Iryna Gurevych
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-16</div></td>
+              <td class="tbl-left"><em><u>ACCURAT Toolkit for Multi-Level Alignment and Information Extraction from Comparable Corpora</u></em><BR />
+Mārcis Pinnis, Radu Ion, Dan Ştefănescu, Fangzhong Su, Inguna Skadiļa, Andrejs Vasiļjevs and Bogdan Babych
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-17</div></td>
+              <td class="tbl-left"><em><u>Demonstration of IlluMe: Creating Ambient According to Instant Message Logs</u></em><BR />
+Lun-Wei Ku, Cheng-Wei Sun and Ya-Hsin Hsueh
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-18</div></td>
+              <td class="tbl-left"><em><u>INPRO_iSS: A Component for Just-In-Time Incremental Speech Synthesis</u></em><BR />
+Timo Baumann and David Schlangen
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-19</div></td>
+              <td class="tbl-left"><em><u>WizIE: A Best Practices Guided Development Environment for Information Extraction</u></em><BR />
+Yunyao Li, Laura Chiticariu, Huahai Yang, Frederick Reiss and Arnaldo Carreno-fuentes
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-20</div></td>
+              <td class="tbl-left"><em><u>A System for Real-time Twitter Sentiment Analysis of 2012 U.S. Presidential Election Cycle</u></em><BR />
+Hao Wang, Dogan Can, Abe Kazemzadeh, François Bar and Shrikanth Narayanan
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-21</div></td>
+              <td class="tbl-left"><em><u>Building Trainable Taggers in a Web-based, UIMA-Supported NLP Workbench</u></em><BR />
+Rafal Rak, BalaKrishna Kolluru and Sophia Ananiadou
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-22</div></td>
+              <td class="tbl-left"><em><u>Akamon: An Open Source Toolkit for Tree/Forest-Based Statistical Machine Translation</u></em><BR />
+Xianchao Wu, Takuya Matsuzaki and Jun'ichi Tsujii
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-23</div></td>
+              <td class="tbl-left"><em><u>Subgroup Detector: A System for Detecting Subgroups in Online Discussions</u></em><BR />
+Amjad Abu-Jbara and Dragomir Radev
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-24</div></td>
+              <td class="tbl-left"><em><u>IRIS: a Chat-oriented Dialogue System based on the Vector Space Model</u></em><br />
+                Rafael E. Banchs and Haizhou Li </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-25</div></td>
+              <td class="tbl-left"><em><u>Online Plagiarized Detection Through Exploiting Lexical, Syntax, and Semantic Information</u></em><BR />
+Wan-Yu Lin, Nanyun Peng, Chun-Chao Yen and Shou-de Lin
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">D-26</div></td>
+              <td class="tbl-left"><em><u>FLOW: A First-Language-Oriented Writing Assistant System</u></em><BR />
+MeiHua Chen, ShihTing Huang, HungTing Hsieh, TingHui Kao and Jason S. Chang
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-27</div></td>
+              <td class="tbl-left"><em><u>NiuTrans: An Open Source Toolkit for Phrase-based and Syntax-based Machine Translation</u></em><br />
+                Tong Xiao, Jingbo Zhu, Hao Zhang and Qiang Li </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-28</div></td>
+              <td class="tbl-left"><em><u>QuickView: NLP-based Tweet Search </u></em><br />
+                Xiaohua Liu, Furu Wei, Ming Zhou and QuickView Team Microsoft </td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">D-29</div></td>
+              <td class="tbl-left"><em><u>Syntactic Annotations for the Google Books NGram Corpus</u></em><BR />
+Yuri Lin, Jean-Baptiste Michel, Erez Aiden Lieberman, Jon Orwant, Will Brockman and Slav Petrov
+</td>
+            </tr>
+            
+            
+             <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+          
+             <tr>
+                      <td colspan="2" class="stitle-into">
+                      
+                      
+                      <a name="4A">
+
+<strong>Session 4A: (July 10, 11:00 - 12:30) The People (Chair: Ulrich Schäfer)</strong></a></td></tr></table>
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>Rediscovering ACL Discoveries Through the Lens of ACL Anthology Network Citing Sentences</em></u><BR  />
+  Dragomir Radev and Amjad Abu-Jbara
+  
+</td></tr> <tr><td class="tbl-left"><u><em>Towards a Computational History of the ACL: 1980-2008</em></u><br  />
+
+Ashton Anderson, Dan Jurafsky and Daniel A. McFarland
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Discovering Factions in the Computational Linguistics Community
+
+</u></em><br  />
+
+
+
+Yanchuan Sim, Noah A. Smith and David A. Smith
+
+</td></tr>
+
+
+<tr><td class="tbl-left"><u><em>
+
+
+
+He Said, She Said: Gender in the ACL Anthology
+
+
+
+
+</em></u><br  />
+
+
+Adam Vogel and Dan Jurafsky
+
+
+
+</td></tr> <tr>
+               <td class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="4B">
+  
+  
+  
+  
+  <strong>Session 4B: (July 10, 11:00 - 12:30) Machine Translation (Chair: Malte Nuhn)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  Translation Model Adaptation for Statistical Machine Translation with Monolingual Topic Information  </em></u><BR  />
+  
+  Jinsong Su, Hua Wu, Haifeng Wang, Yidong Chen, Xiaodong Shi, Huailin Dong and Qun Liu
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+A Statistical Model for Unsupervised and Semi-supervised Transliteration Mining
+</em></u><br  />
+Hassan Sajjad, Alexander Fraser and Helmut Schmid
+</td></tr><tr><td class="tbl-left"><em><u>
+Modified Distortion Matrices for Phrase-Based Statistical Machine Translation
+</u></em><br  />
+Arianna Bisazza and Marcello Federico
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="4C">
+  <strong>Session 4C: (July 10, 11:00 - 12:30) Parsing (Chair: Emily Pitler)</strong>
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>Semantic Parsing with Bayesian Tree Transducers
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Bevan Jones, Mark Johnson and Sharon Goldwater
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Dependency Hashing for n-best CCG Parsing
+
+
+
+
+</em></u><br  />
+
+
+
+Dominick Ng and James R. Curran
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Strong Lexicalization of Tree Adjoining Grammars
+
+</u></em><br  />
+
+
+
+Andreas Maletti and Joost Engelfriet
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="4D">
+  
+  
+  
+  
+  <strong> Session 4D: (July 10, 11:00 - 12:30) Social Media (Chair: Miles Osborne)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Tweet Recommendation with Graph Co-Ranking
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Rui Yan, Mirella Lapata and Xiaoming Li
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Joint Inference of Named Entity Recognition and Normalization for Tweets
+
+
+
+
+</em></u><br  />
+
+
+
+Xiaohua Liu, Ming Zhou, Xiangyang Zhou, Zhongyang Fu and Furu Wei
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Finding Bursty Topics from Microblogs
+
+</u></em><br  />
+
+
+
+Qiming Diao, Jing Jiang, Feida Zhu and Ee-Peng Lim
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="4E">
+  
+  
+  
+  
+  <strong> Session 4E: (July 10, 11:00 - 12:30) User generated content (Chair: Jordan Boyd-Graber)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Spice it up? Mining Refinements to Online Instructions from User Generated Content
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Gregory Druck and Bo Pang
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Sentence Dependency Tagging in Online Question Answering Forums
+
+
+
+
+</em></u><br  />
+
+
+
+Zhonghua Qu and Yang Liu
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Mining Entity Types from Query Logs via User Intent Modeling
+
+</u></em><br  />
+
+
+
+Patrick Pantel, Thomas Lin and Michael Gamon
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="5A">
+  
+  
+  
+  
+  <strong>Session 5A: (July 10, 14:00 - 15:30) The Contents (Chair: Min Yen Kan)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Discourse Structure and Computation: Past, Present and Future
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Bonnie Webber and Aravind Joshi
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Extracting glossary sentences from scholarly articles: A comparative evaluation of pattern bootstrapping and deep analysis
+
+
+
+
+</em></u><br  />
+
+
+
+Melanie Reiplinger, Ulrich Schafer and Magdalena Wolska
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Applying Collocation Segmentation to the ACL Anthology Reference Corpus
+
+</u></em><br  />
+
+
+
+Vidas Daudaravicius
+
+</td></tr>
+
+
+<tr><td class="tbl-left"><u><em>
+
+
+
+Text Reuse with ACL: (Upward) Trends
+
+
+
+
+</em></u><br  />
+
+Parth Gupta and Paolo Rosso
+
+
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="5B">
+  
+  
+  
+  
+  <strong> Session 5B: (July 10, 14:00 - 15:30) NLP Appst (Chair: Katja Filippova)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Cross-Lingual Mixture Model for Sentiment Classification
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Xinfan Meng, Furu Wei, Xiaohua Liu, Ming Zhou, Ge Xu and Houfeng Wang
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Community Answer Summarization for Multi-Sentence Question with Group L1 Regularization
+
+
+
+
+</em></u><br  />
+
+
+
+Wen Chan, Xiangdong Zhou, Wei Wang and Tat-Seng Chua
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Error Mining on Dependency Trees
+
+</u></em><br  />
+
+
+
+Claire Gardent and Shashi Narayan
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="5C">
+  
+  
+  
+  
+  <strong> Session 5C: (July 10, 14:00 - 15:30) Machine Learning (Chair: Sebastian Riedel)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Computational Approaches to Sentence Completion
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Geoffrey Zweig, John C. Platt, Christopher Meek, Christopher J.C. Burges, Ainur Yessenalina and Qiang Liu
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Iterative Viterbi A* Algorithm for K-Best Sequential Decoding
+
+
+
+
+
+</em></u><br  />
+
+
+
+Zhiheng Huang, Yi Chang, Bo Long, Jean-Francois Crespo, Anlei Dong, Sathiya Keerthi and Su-Lin Wu
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Bootstrapping via Graph Propagation
+
+</u></em><br  />
+
+
+
+Max Whitney and Anoop Sarkar
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="5D">
+  
+  
+  
+  
+  <strong> Session 5D: (July 10, 14:00 - 15:30) Multilinguality (Chair: Julia Hockenmair)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Selective Sharing for Multilingual Dependency Parsing
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Tahira Naseem, Regina Barzilay and Amir Globerson
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+The Creation of a Corpus of English Metalanguage
+
+
+
+
+
+</em></u><br  />
+
+
+Shomir Wilson
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Crosslingual Induction of Semantic Roles
+
+</u></em><br  />
+
+
+
+Ivan Titov and Alexandre Klementiev
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="5E">
+  
+  
+  
+  
+  <strong> Session 5E: (July 10, 14:00 - 15:30) Parsing (Chair: Bevan Jones)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Head-driven Transition-based Parsing with Top-down Prediction
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Katsuhiko Hayashi, Taro Watanabe, Masayuki Asahara and Yuji Matsumoto
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+MIX Is Not a Tree-Adjoining Language
+
+
+
+
+
+</em></u><br  />
+
+
+Makoto Kanazawa and Sylvain Salvati
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Exploiting Multiple Treebanks for Parsing with Quasi-synchronous Grammars
+
+</u></em><br  />
+
+
+
+Zhenghua Li, Ting Liu and Wanxiang Che
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="6A">
+  
+  
+  
+  
+  <strong> Session 6A: (July 10, 16:00 - 17:30) The Anthology (Chair: Deyi Xiong)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Integrating User-Generated Content in the ACL Anthology
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Praveen Bysani and Min-Yen Kan
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+Towards an ACL Anthology Corpus with Logical Document Structure. An Overview of the ACL 2012 Contributed Task
+
+
+
+
+</em></u><br  />
+
+
+
+Ulrich Schafer, Jonathon Read and Stephan Oepen
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Towards High-Quality Text Stream Extraction from PDF. Technical Background to the ACL 2012 Contributed Task
+
+</u></em><br />
+
+
+
+��yvind Raddum Berg, Stephan Oepen and Jonathon Read
+
+</td></tr>
+
+
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Combining OCR Outputs for Logical Document Structure Markup. Technical Background to the ACL 2012 Contributed Task</em></u><br />  
+  Ulrich Schafer and Benjamin Weitz
+  
+  
+</td></tr>
+
+
+
+<tr><td class="tbl-left"><u><em>
+
+
+
+Linking Citations to their Bibliographic references
+
+
+
+
+</em></u><br  />
+
+Huy Do Hoang Nhat and Praveen Bysani
+
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="6B">
+  
+  
+  
+  
+  <strong> Session 6B: (July 10, 16:00 - 17:30) Names (Chair: Xiaohua Liu) </strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  A Probabilistic Model for Canonicalizing Named Entity Mentions
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Dani Yogatama, Yanchuan Sim and Noah A. Smith
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+Multilingual Named Entity Recognition using Parallel Data and Metadata from Wikipedia
+
+
+
+
+
+</em></u><br  />
+
+
+Sungchul Kim, Kristina Toutanova and Hwanjo Yu
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+A Computational Approach to the Automation of Creative Naming
+
+</u></em><br  />
+
+
+
+Gozde Ozbal and Carlo Strapparava
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="6C">
+  
+  
+  
+  
+  <strong> Session 6C: (July 10, 16:00 - 17:30) Relations (Chair: Guillermo Garrido)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Unsupervised Relation Discovery with Sense Disambiguation
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Limin Yao, Sebastian Riedel and Andrew McCallum
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+Reducing Wrong Labels in Distant Supervision for Relation Extraction
+
+
+
+
+
+</em></u><br  />
+
+
+Shingo Takamatsu, Issei Sato and Hiroshi Nakagawa
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Finding Salient Dates for Building Thematic Timelines
+
+</u></em><br  />
+
+
+
+Remy Kessler, Xavier Tannier, Caroline Hagege, Veronique Moriceau and Andre Bittar
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="6D">
+  
+  
+  
+  
+  <strong> Session 6D: (July 10, 16:00 -17:30) Topics (Chair: Tadashi Nomoto)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Historical Analysis of Legal Opinions with a Sparse Mixed-Effects Latent Variable Model
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  William Yang Wang, Elijah Mayfield, Suresh Naidu and Jeremiah Dittmar
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+A Topic Similarity Model for Hierarchical Phrase-based Translation
+
+
+
+
+</em></u><br  />
+
+
+Xinyan Xiao, Deyi Xiong, Min Zhang, Qun Liu and Shouxun Lin
+
+
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+
+
+
+Modeling Topic Dependencies in Hierarchical Text Categorization
+
+</u></em><br  />
+
+
+
+Alessandro Moschitti, Qi Ju and Richard Johansson
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="6E">
+  
+  
+  
+  
+  <strong> Session 6E: (July 10, 16:00 - 17:30) Parsing (Chair: Andreas Maletti)</strong>
+  
+  
+  
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  
+  
+  Attacking Parsing Bottlenecks with Unlabeled Data and Relevant Factorizations
+  
+  
+  
+  
+  </em></u><BR  />
+  
+  
+  
+  
+  Emily Pitler
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+
+
+
+Semi-supervised Dependency Parsing using Lexical Affinities
+
+
+
+
+</em></u><br  />
+
+
+Seyed Abolghasem Mirroshandel, Alexis Nasr and Joseph Le Roux
+
+
+
+</td></tr>
+
+
+
+
+
+ <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+        </tr>
+            
+            
+            
+            
+            
+            <tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="7A">
+  
+  <strong>Session 7A: (July 11, 11:00 - 12:30) Parsing (Chair: Yusuke Miyao)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Higher-order Constituent Parsing and Parser Combination
+  
+  </em></u><BR  />
+  
+  Xiao Chen and Chunyu Kit
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Joint Evaluation of Morphological Segmentation and Syntactic Parsing
+
+</em></u><br  />
+
+Reut Tsarfaty, Joakim Nivre and Evelina Andersson </td></tr><tr><td class="tbl-left"><em><u>
+
+A Comparison of Chinese Parsers for Stanford Dependencies
+
+</u></em><br  />
+
+Wanxiang Che, Valentin Spitkovsky and Ting Liu
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+A Feature-Rich Constituent Context Model for Grammar Induction
+
+</u></em><br  />
+
+Dave Golland, John DeNero and Jakob Uszkoreit
+
+</td></tr>
+
+ <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+        </tr>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="7B">
+  
+  <strong>Session 7B: (July 11, 11:00 - 12:30) Machine Translation (Chair: Keh-Yih Su)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Private Access to Phrase Tables for Statistical Machine Translation
+  
+  </em></u><BR  />
+  
+  Nicola Cancedda
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Fast and Scalable Decoding with Language Model Look-Ahead for Phrase-based Statistical Machine Translation
+
+</em></u><br  />
+
+Joern Wuebker, Hermann Ney and Richard Zens</td></tr><tr><td class="tbl-left"><em><u>
+
+Head-Driven Hierarchical Phrase-based Translation
+
+</u></em><br  />
+
+Junhui Li, Zhaopeng Tu, Guodong Zhou and Josef van Genabith
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Joint Learning of a Dual SMT System for Paraphrase Generation
+  
+  </em></u><br  />
+  
+  Hong Sun and Ming Zhou </td></tr>
+  <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+        </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="7C">
+  
+  <strong>Session 7C: (July 11, 11:00 - 12:30) Relations and events (Chair: Surdeanu Mihai)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  A Novel Burst-based Text Representation Model for Scalable Event Detection
+  
+  </em></u><BR  />
+  
+  Xin Zhao, Rishan Chen, Kai Fan, Hongfei Yan and Xiaoming Li
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Graph-based Cross-lingual Projection Approach for Weakly Supervised Relation Extraction
+
+</em></u><br  />
+
+Seokhwan Kim and Gary Geunbae Lee </td></tr><tr><td class="tbl-left"><em><u>
+
+Pattern Learning for Relation Extraction with a Hierarchical Topic Model
+
+</u></em><br  />
+
+Enrique Alfonseca, Katja Filippova, Jean-Yves Delort and Guillermo Garrido
+
+</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="7D">
+  
+  <strong>Session 7D: (July 11, 11:00 - 12:30) Discourse (Chair: Marie-Francine Moens)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Self-Disclosure and Relationship Strength in Twitter Conversations
+  
+  </em></u><BR  />
+  
+  JinYeong Bak, Suin Kim and Alice Oh
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Genre Independent Subgroup Detection in Online Discussion Threads: A Study of Implicit Attitude using Textual Latent Semantics
+
+</em></u><br  />
+
+Pradeep Dasigi, Weiwei Guo and Mona Diab </td></tr><tr><td class="tbl-left"><em><u>
+
+Learning to Temporally Order Medical Events in Clinical Text
+
+</u></em><br  />
+
+Preethi Raghavan, Albert Lai and Eric Fosler-Lussier
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  A Context-sensitive, Multi-faceted Model of Lexico-Conceptual Affect
+  
+  </em></u><br  />
+  
+  Tony Veale </td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="7E">
+  
+  <strong>Session 7E: (July 11, 11:00 - 12:30) Machine Learning (Chair: Shou-de Lin)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Decoding Running Key Ciphers
+  
+  </em></u><BR  />
+  
+  Sravana Reddy and Kevin Knight
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Using Rejuvenation to Improve Particle Filtering for Bayesian Word Segmentation
+
+</em></u><br  />
+
+Benjamin Borschinger and Mark Johnson </td></tr><tr><td class="tbl-left"><em><u>
+
+Baselines and Bigrams: Simple, Good Sentiment and Topic Classification
+
+</u></em><br  />
+
+Sida Wang and Christopher Manning
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Automatically Learning Measures of Child Language Development
+  
+  
+  </em></u><br  />
+  
+  Sam Sahakian and Benjamin Snyder </td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="8A">
+  
+  <strong>Session 8A: (July 11, 16:00 - 17:20) Parsing and Machine Translation (Chair: Mu Li)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  A Comparative Study of Target Dependency Structures for Statistical Machine Translation
+  
+  </em></u><BR  />
+  
+  Xianchao Wu, Katsuhito Sudoh, Kevin Duh, Hajime Tsukada and Masaaki Nagata
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Robust Conversion of CCG Derivations to Phrase Structure Trees
+
+</em></u><br  />
+
+Jonathan K. Kummerfeld, Dan Klein and James R. Curran </td></tr><tr><td class="tbl-left"><em><u>
+
+Estimating Compact Yet Rich Tree Insertion Grammars
+
+</u></em><br  />
+
+Elif Yamangil and Stuart Shieber
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Topic Models for Dynamic Translation Model Adaptation
+  
+  </em></u><br  />
+  
+  Vladimir Eidelman, Jordan Boyd-Graber and Philip Resnik </td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="8B">
+  
+  <strong>Session 8B: (July 11, 16:00 - 17:20) Multilinguality (Chair: Hua Wu)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Detecting Semantic Equivalence and Information Disparity in Cross-lingual Documents
+  
+  </em></u><BR  />
+  
+  Yashar Mehdad, Matteo Negri and Marcello Federico
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Cross-lingual Parse Disambiguation based on Semantic Correspondence
+
+</em></u><br  />
+
+Lea Frermann and Francis Bond</td></tr><tr><td class="tbl-left"><em><u>
+
+Learning to Find Translations and Transliterations on the Web
+
+</u></em><br  />
+
+Joseph Z. Chang, Jason S. Chang and Roger Jyh-Shing Jang
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Beefmoves: Dissemination, Diversity, and Dynamics of English Borrowings in a German Hip Hop Forum
+  
+  </em></u><br  />
+  
+  Matt Garley and Julia Hockenmaier </td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="8C">
+  
+  <strong>Session 8C: (July 11, 16:00 - 17:20) Meaning (Chair: Sameer Pradhan)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Learning the Latent Semantics of a Concept from its Definition
+  
+  </em></u><BR  />
+  
+  Weiwei Guo and Mona Diab
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Unsupervised Semantic Role Induction with Global Role Ordering
+
+</em></u><br  />
+
+Nikhil Garg and James Henserdon </td></tr><tr><td class="tbl-left"><em><u>
+
+Humor as Circuits in Semantic Networks
+
+</u></em><br  />
+
+Igor Labutov and Hod Lipson
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Crowdsourcing Inference-Rule Evaluation
+  
+  </em></u><br  />
+  
+  Naomi Zeichner, Jonathan Berant and Ido Dagan </td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="8D">
+  
+  <strong>Session 8D: (July 11, 16:00 - 17:20) NLP Apps and data (Chair: Ulrich Schäfer)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  A Comprehensive Gold Standard for the Enron Organizational Hierarchy
+  
+  </em></u><BR  />
+  
+  Apoorv Agarwal, Adinoyi Omuya, Aaron Harnly and Owen Rambow
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Two-step Approach to Sentence Compression of Spoken Utterances
+
+</em></u><br  />
+
+Dong Wang, Xian Qian and Yang Liu </td></tr><tr><td class="tbl-left"><em><u>
+
+Syntactic Stylometry for Deception Detection
+
+</u></em><br  />
+
+Song Feng, Ritwik Banerjee and Yejin Choi
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Transforming Standard Arabic to Colloquial Arabic
+  
+  </em></u><br  />
+  
+  Emad Mohamed, Behrang Mohit and Kemal Oflazer</td></tr> <tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="8E">
+  
+  <strong>Session 8E: (July 11, 16:00 - 17:20) NLP Apps (Chair: Hae-Chang Rim)</strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Corpus-based Interpretation of Instructions in Virtual Environments
+  
+  
+  </em></u><BR  />
+  
+  Luciana Benotti, Martin Villalba, Tessa Lau and Julian Cerruti
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Automatically Mining Question Reformulation Patterns from Search Log Data
+
+</em></u><br  />
+
+Xiaobing Xue, Yu Tao, Daxin Jiang and Hang Li</td></tr><tr><td class="tbl-left"><em><u>
+
+Native Language Detection with Tree Substitution Grammars
+
+</u></em><br  />
+
+Benjamin Swanson and Eugene Charniak
+
+</td></tr>
+
+<tr><td class="tbl-left"><u><em>
+  
+  Tense and Aspect Error Correction for ESL Learners Using Global Context
+  
+  </em></u><br  />
+  
+  Toshikazu Tajiri, Mamoru Komachi and Yuji Matsumoto </td></tr>
+
+
+            
+            
+            
+            
+            
+            <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-AM-2A">
+  
+  <strong>Session 1-AM-2A: Machine Translation: Bilingual Lexicons and Alignment </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+  Syntactic Transfer Using a Bilingual Lexicon
+  
+  
+  </em></u><BR  />
+  
+ Greg Durrett, Adam Pauls and Dan Klein
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Regularized Interlingual Projections: Evaluation on Multilingual Transliteration
+
+</em></u><br  />
+
+Jagadeesh Jagarlamudi and Hal Daume III</td></tr><tr><td class="tbl-left"><em><u>
+
+Bilingual Lexicon Extraction from Comparable Corpora Using Label Propagation
+
+
+</u></em><br  />
+
+Akihiro Tamura, Taro Watanabe and Eiichiro Sumita
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-AM-2B">
+  
+  <strong>Session 1-AM-2B: Social Media: Author Style and Attribution </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Lexical Differences in Autobiographical Narratives from Schizophrenic Patients and Healthy Controls
+  
+  
+  </em></u><BR  />
+  
+ Kai Hong, Christian G. Kohler, Mary E. March, Amber A. Parker and Ani Nenkova
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Streaming Analysis of Discourse Participants
+
+</em></u><br  />
+
+Benjamin Van Durme
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Detecting Subgroups in Online Discussions by Modeling Positive and Negative Relations among Participants
+
+
+</u></em><br  />
+
+Ahmed Hassan, Amjad Abu-Jbara and Dragomir Radev
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-AM-2C">
+  
+  <strong>Session 1-AM-2C: Dialogue and Interactive Systems </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Generative Goal-Driven User Simulation for Dialog Management
+  
+  
+  </em></u><BR  />
+  
+ Aciel Eshky, Ben Allison and Mark Steedman
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Optimising Incremental Dialogue Decisions Using Information Density for Interactive Systems
+
+</em></u><br  />
+
+Nina Dethlefs, Helen Hastie, Verena Rieser and Oliver Lemon
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Mixed Membership Markov Models for Unsupervised Conversation Modeling
+
+
+</u></em><br  />
+
+Michael J. Paul
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-AM-2D">
+  
+  <strong>Session 1-AM-2D: Information Extraction: Entity Disambiguation </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ An Entity-Topic Model for Entity Linking
+  
+  
+  </em></u><BR  />
+  
+ Xianpei Han and Le Sun
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Linking Named Entities to Any Database
+
+</em></u><br  />
+
+Avirup Sil, Ernest Cronin, Penghai Nie, Yinfei Yang, Ana-Maria Popescu and Alexander Yates
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Towards Efficient Named-Entity Rule Induction for Customizability
+
+
+</u></em><br  />
+
+Ajay Nagesh, Ganesh Ramakrishnan, Laura Chiticariu, Rajasekar Krishnamurthy, Ankush Dharkar and Pushpak Bhattacharyya
+
+</td></tr>
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-1A">
+  
+  <strong>Session 1-PM-1A: Sentiment Analysis </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Active Learning for Imbalanced Sentiment Classification
+  
+  
+  </em></u><BR  />
+  
+ Shoushan Li, Shengfeng Ju, Guodong Zhou and Xiaojun Li
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Weakly Supervised Model for Sentence-Level Semantic Orientation Analysis with Multiple Experts
+
+</em></u><br  />
+
+Lizhen Qu, Rainer Gemulla and Gerhard Weikum
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Collocation Polarity Disambiguation Using Web-based Pseudo Contexts
+
+
+</u></em><br  />
+
+Yanyan Zhao, Bing Qin and Ting Liu
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-1B">
+  
+  <strong>Session 1-PM-1B: Semantics: Nouns, Verbs and Predicates </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td width="100%" class="tbl-left"><u><em>
+  
+ Aligning Predicates across Monolingual Comparable Texts using Graph-based Clustering
+  
+  
+  </em></u><BR  />
+  
+ Michael Roth and Anette Frank
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Local and Global Context for Supervised and Unsupervised Metonymy Resolution
+
+</em></u><br  />
+
+Vivi Nastase, Alex Judea, Katja Markert and Michael Strube
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Learning Verb Inference Rules from Linguistically-Motivated Evidence
+
+
+</u></em><br  />
+
+Hila Weisman, Jonathan Berant, Idan Szpektor and Ido Dagan
+
+</td></tr>
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+  <td colspan="2" class="stitle-into"><a name="S1-PM-1C"> <strong>Session 1-PM-1C: Machine Learning: Latent Models </strong> </a></td>
+             </tr>
+</table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Spectral Dependency Parsing with Latent Variables
+  
+  
+  </em></u><BR  />
+  
+ Paramveer Dhillon, Jordan Rodu, Michael Collins, Dean Foster and Lyle Ungar
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Phrase-Discovering Topic Model Using Hierarchical Pitman-Yor Processes
+
+</em></u><br  />
+
+Robert Lindsey, William Headden and Michael Stipicevic
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+A Bayesian Model for Learning SCFGs with Discontiguous Rules
+
+
+</u></em><br  />
+
+Abby Levenberg, Chris Dyer and Phil Blunsom
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-1D">
+  
+  <strong>Session 1-PM-1D: Summarization </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Multiple Aspect Summarization Using Integer Linear Programming
+  
+  
+  </em></u><BR  />
+  
+ Kristian Woodsend and Mirella Lapata
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Minimal Dependency Length in Realization Ranking
+
+</em></u><br  />
+
+Michael White and Rajakrishnan Rajkumar
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Framework of Automatic Text Summarization Using Reinforcement Learning
+
+
+</u></em><br  />
+
+Seonggi Ryang and Takeshi Abekawa
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-2A">
+  
+  <strong>Session 1-PM-2A: Machine Translation </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Large Scale Decipherment for Out-of-Domain Machine Translation
+  
+  
+  </em></u><BR  />
+  
+ Qing Dou and Kevin Knight
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+N-gram-based Tense Models for Statistical Machine Translation
+
+</em></u><br  />
+
+Zhengxian Gong, Min Zhang, Chew Lim Tan and Guodong Zhou
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Source Language Adaptation for Resource-Poor Machine Translation
+
+
+</u></em><br  />
+
+Pidong Wang, Preslav Nakov and Hwee Tou Ng
+
+</td></tr>
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-2B">
+  
+  <strong>Session 1-PM-2B: Dependency Parsing  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Exploiting Reducibility in Unsupervised Dependency Parsing
+  
+  
+  </em></u><BR  />
+  
+ David Mareček and Zdeněk Žabokrtský
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Improving Transition-Based Dependency Parsing with Buffer Transitions
+
+</em></u><br  />
+
+Daniel Fernandez-Gonzalez and Carlos Gomez-Rodriguez
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Generalized Higher-Order Dependency Parsing with Cube Pruning
+
+
+</u></em><br  />
+
+Hao Zhang and Ryan McDonald
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-2C">
+  
+  <strong> Session 1-PM-2C: Phonemes, Words and Speech </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Universal Grapheme-to-Phoneme Prediction Over Latin Alphabets
+  
+  
+  </em></u><BR  />
+  
+ Young-Bum Kim and Benjamin Snyder
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Name Phylogeny: A Generative Model of String Variation
+
+</em></u><br  />
+
+Nicholas Andrews, Jason Eisner and Mark Dredze
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Syntactic Surprisal Affects Spoken Word Duration in Conversational Contexts
+
+
+</u></em><br  />
+
+Vera Demberg, Asad Sayeed, Philip Gorinski and Nikolaos Engonopoulos
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S1-PM-2D">
+  
+  <strong> Session 1-PM-2D: Question Answering </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Why Question Answering using Sentiment Analysis and Word Classes
+  
+  
+  </em></u><BR  />
+  
+Jong-Hoon Oh, Kentaro Torisawa, Chikara Hashimoto, Takuya Kawada, Stijn De Saeger, Jun'ichi Kazama and Yiou Wang
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Natural Language Questions for the Web of Data
+
+</em></u><br  />
+
+Mohamed Yahya, Klaus Berberich, Shady Elbassuoni, Maya Ramanath, Volker Tresp and Gerhard Weikum
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Answering Opinion Questions on Products by Exploiting Hierarchical Organization of Consumer Reviews
+
+
+</u></em><br  />
+
+Jianxing Yu, Zheng-Jun Zha and Tat-Seng Chua
+
+</td></tr>
+            
+            <td colspan="2" class="stitle-into">&nbsp;</td>
+          
+          
+             <tr>
+                      <td colspan="2" class="stitle-into"><div align="left"><a name="E-P"><strong>EMNLP Poster Session (July 12, 18:00 - 22:00) </strong></a></div></td>
+        </tr>
+      </table>         <table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+			<tr>
+			  <td> </td>
+			</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td width="9%" class="tbl-right"><div align="center">P-1</div></td>
+              <td width="91%" class="tbl-left"><em><u>Locally Training the Log-Linear Model for SMT</u></em><BR />
+Lemao Liu, Hailong Cao, Taro Watanabe, Tiejun Zhao, Mo Yu and Conghui Zhu</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-2</div></td>
+              <td class="tbl-left"><u><em>Iterative Annotation Transformation with Predict-Self Reestimation for Chinese Word Segmentation</em></u><BR />
+Wenbin Jiang, Fandong Meng, Qun Liu and Yajuan Lu
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-3</div></td>
+              <td class="tbl-left"><em><u>Automatically Constructing a Normalisation Dictionary for Microblogs</u></em><BR />
+Bo Han, Paul Cook and Timothy Baldwin
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-4</div></td>
+              <td class="tbl-left"><em><u>Unsupervised PCFG Induction for Grounded Language Learning with Highly Ambiguous Supervision</u></em><BR />
+Joohyun Kim and Raymond Mooney
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-5</div></td>
+              <td class="tbl-left"><em><u>Forced Derivation Tree based Model Training to Statistical Machine Translation</u></em><BR />
+Nan Duan, Mu Li and Ming Zhou
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-6</div></td>
+              <td class="tbl-left"><em><u>Multi-instance Multi-label Learning for Relation Extraction</u></em><BR />
+Mihai Surdeanu, Julie Tibshirani, Ramesh Nallapati and Christopher D. Manning
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-7</div></td>
+              <td class="tbl-left"><em><u>An "AI readability" Formula for French as a Foreign Language</u></em><BR />
+Thomas Francois and Cedrick Fairon
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-8</div></td>
+              <td class="tbl-left"><em><u>Dynamic Programming for Higher Order Parsing of Gap-Minding Trees</u></em><BR />
+Emily Pitler, Sampath Kannan and Mitchell Marcus
+</td>
+            </tr>
+                       <tr>
+                         <td class="tbl-right"><div align="center">P-9</div></td>
+                         <td class="tbl-left"><em><u>Joint Entity and Event Coreference Resolution across Documents</u></em><BR />
+Heeyoung Lee, Marta Recasens, Angel Chang, Mihai Surdeanu and Dan Jurafsky
+</td>
+                    </tr>           <tr>
+                      <td class="tbl-right"><div align="center">P-10</div></td>
+                      <td class="tbl-left"><em><u>Joint Chinese Word Segmentation, POS Tagging and Parsing</u></em><BR />
+Xian Qian and Yang Liu
+</td>
+                      </tr>           <tr>
+              <td class="tbl-right"><div align="center">P-11</div></td>
+              <td class="tbl-left"><em><u>Translation Model Based Cross-Lingual Language Model Adaptation: from Word Models to Phrase Models</u></em><BR />
+Shixiang Lu, Wei Wei, Xiaoyin Fu and Bo Xu
+</td>
+            </tr>           <tr>
+              <td class="tbl-right"><div align="center">P-12</div></td>
+              <td class="tbl-left"><em><u>Open Language Learning for Information Extraction</u></em><BR />
+Mausam, Michael Schmitz, Stephen Soderland, Robert Bart and Oren Etzioni
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-13</div></td>
+              <td class="tbl-left"><em><u>Modelling Sequential Text with an Adaptive Topic Model</u></em><BR />
+Lan Du, Wray Buntine and Huidong Jin
+/td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-14</div></td>
+              <td class="tbl-left"><em><u>A Comparison of Vector-based Representations for Semantic Composition</u></em><BR />
+William Blacoe and Mirella Lapata
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-15</div></td>
+              <td class="tbl-left"><em><u>Exploiting Chunk-level Features to Improve Phrase Chunking</u></em><BR />
+Junsheng Zhou, Weiguang Qu and Fen Zhang
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-16</div></td>
+              <td class="tbl-left"><em><u>A Beam-Search Decoder for Grammatical Error Correction</u></em><BR />
+Daniel Dahlmeier and Hwee Tou Ng
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-17</div></td>
+              <td class="tbl-left"><em><u>A Statistical Relational Learning Approach to Identifying Evidence Based Medicine Categories</u></em><BR />
+Mathias Verbeke, Vincent Van Asch, Roser Morante, Paolo Frasconi, Walter Daelemans and Luc De Raedt
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-18</div></td>
+              <td class="tbl-left"><em><u>Lyrics, Music, and Emotions</u></em><BR />
+Rada Mihalcea and Carlo Strapparava
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-19</div></td>
+              <td class="tbl-left"><em><u>Assessment of ESL Learners' Syntactic Competence Based on Similarity Measures</u></em><BR />
+Su-Youn Yoon and Suma Bhat
+</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-20</div></td>
+              <td class="tbl-left"><em><u>A Unified Approach to Transliteration-based Text Input with Online Spelling Correction</u></em><BR />
+Hisami Suzuki and Jianfeng Gao
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-21</div></td>
+              <td class="tbl-left"><em><u>Excitatory or Inhibitory: A New Semantic Orientation Extracts Contradiction and Causality from the Web</u></em><BR />
+Chikara Hashimoto, Kentaro Torisawa, Stijn De Saeger, Jong-Hoon Oh and Jun'ichi Kazama
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-22</div></td>
+              <td class="tbl-left"><em><u>Enlarging Paraphrase Collections through Generalization and Instantiation</u></em><BR />
+Atsushi Fujita, Pierre Isabelle and Roland Kuhn
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-23</div></td>
+              <td class="tbl-left"><em><u>Concurrent Acquisition of Word Meaning and Lexical Categories</u></em><BR />
+Afra Alishahi and Grzegorz Chrupala
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-24</div></td>
+              <td class="tbl-left"><em><u>Do Neighbours Help? An Exploration of Graph-based Algorithms for Cross-domain Sentiment Classification<br/> </u></em>Natalia Ponomareva and Mike Thelwall </td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-25</div></td>
+              <td class="tbl-left"><em><u>Learning Lexicon Models from Search Logs for Query Expansion</u></em><BR />
+Jianfeng Gao, Shasha Xie, Xiaodong He and Alnur Ali
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-26</div></td>
+              <td class="tbl-left"><em><u>Joint Inference for Event Timeline Construction</u></em><BR />
+Quang Do, Wei Lu and Dan Roth
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-27</div></td>
+              <td class="tbl-left"><em><u>Three Dependency-and-Boundary Models for Grammar Induction</u></em><BR />
+Valentin I. Spitkovsky, Hiyan Alshawi and Daniel Jurafsky
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-28</div></td>
+              <td class="tbl-left"><em><u>Exploring Adaptor Grammars for Native Language Identification</u></em><BR />
+              Sze-Meng Jojo Wong, Mark Dras and Mark Johnson</td>
+            </tr>
+            <tr>
+              <td class="tbl-right"><div align="center">P-29</div></td>
+              <td class="tbl-left"><em><u>Discovering Diverse and Salient Threads in Document Collections</u></em><BR />
+Jennifer Gillenwater, Alex Kulesza and Ben Taskar
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-30</div></td>
+              <td class="tbl-left"><em><u>Generalizing Sub-sentential Paraphrase Acquisition across Original Signal Type of Text Pairs</u></em><BR />
+Aurelien Max, Houda Bouamor and Anne Vilnat
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-31</div></td>
+              <td class="tbl-left"><em><u>Parse, Price and Cut - Delayed Column and Row Generation for Graph Based Parsers</u></em><BR />
+Sebastian Riedel, David Smith and Andrew McCallum
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-32</div></td>
+              <td class="tbl-left"><em><u>Domain Adaptation for Coreference Resolution: An Adaptive Ensemble Approach</u></em><BR />
+Jian Bo Yang, Qi Mao, Qiao Liang Xiang, Ivor Wai-Hung Tsang, Kian Ming Adam Chai and Hai Leong Chieu
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-33</div></td>
+              <td class="tbl-left"><em><u>Weakly Supervised Training of Semantic Parsers</u></em><BR />
+Jayant Krishnamurthy and Tom Mitchell
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-34</div></td>
+              <td class="tbl-left"><em><u>Cross-Lingual Language Modeling with Syntactic Reordering for Low-Resource Speech Recognition</u></em><BR />
+Ping Xu and Pascale Fung
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-35</div></td>
+              <td class="tbl-left"><em><u>Resolving Complex Cases of Definite Pronouns: The Winograd Schema Challenge</u></em><BR />
+Altaf Rahman and Vincent Ng
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-36</div></td>
+              <td class="tbl-left"><em><u>A Sequence Labelling Approach to Quote Attribution</u></em><BR />
+Timothy O'Keefe, Silvia Pareti, James R. Curran, Irena Koprinska and Matthew Honnibal
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-37</div></td>
+              <td class="tbl-left"><em><u>SSHLDA: A Semi-Supervised Hierarchical Topic Model</u></em><BR />
+Xian-Ling Mao, Zhao-Yan Ming, Tat-Seng Chua, Si Li, Hongfei Yan and Xiaoming Li
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-38</div></td>
+              <td class="tbl-left"><em><u>Improving NLP through Marginalization of Hidden Syntactic Structure</u></em><BR />
+Jason Naradowsky, Sebastian Riedel and David Smith
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-39</div></td>
+              <td class="tbl-left"><em><u>Type-Supervised Hidden Markov Models for Part-of-Speech Tagging with Incomplete Tag Dictionaries</u></em><BR />
+Dan Garrette and Jason Baldridge
+</td>
+            </tr><tr>
+              <td class="tbl-right"><div align="center">P-40</div></td>
+              <td class="tbl-left"><em><u>Explore Person Specific Evidence in Web Person Name Disambiguation</u></em><BR />
+Liwei Chen, Yansong Feng, Lei Zou and Dongyan Zhao
+</td>
+            </tr>
+            
+
+<tr>
+               <td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+          
+             <tr>
+                      <td colspan="2" class="stitle-into">  <div align="left"><a name="S2-AM-2A">
+  
+  <strong> Session 2-AM-2A: Machine Translation: Role of Syntax  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Inducing a Discriminative Parser to Optimize Machine Translation Reordering
+  
+  
+  </em></u><BR  />
+  
+Graham Neubig, Taro Watanabe and Shinsuke Mori
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Re-training Monolingual Parser Bilingually for Syntactic SMT
+
+</em></u><br  />
+
+Shujie Liu, Chi-Ho Li, Mu Li and Ming Zhou
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Transforming Trees to Improve Syntactic Convergence
+
+
+</u></em><br  />
+
+David Burkett and Dan Klein
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-AM-2B">
+  
+  <strong> Session 2-AM-2B: Information Extraction: Temporally-Aware Extraction  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+ Learning Constraints for Consistent Timeline Extraction
+  
+  
+  </em></u><BR  />
+  
+David McClosky and Christopher D. Manning
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Identifying Constant and Unique Relations by using Time-Series Text
+
+</em></u><br  />
+
+Yohei Takaku, Nobuhiro Kaji, Naoki Yoshinaga and Masashi Toyoda
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+No Noun Phrase Left Behind: Detecting and Typing Unlinkable Entities
+
+</u></em><br  />
+
+Thomas Lin, Mausam and Oren Etzioni
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-AM-2C">
+  
+  <strong> Session 2-AM-2C: Discourse and Generation  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+A Novel Discriminative Framework for Sentence-Level Discourse Analysis
+  
+  
+  </em></u><BR  />
+  
+Shafiq Joty, Giuseppe Carenini and Raymond Ng
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Using Discourse Information for Paraphrase Extraction
+
+</em></u><br  />
+
+Michaela Regneri and Rui Wang
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Generating Non-Projective Word Order in Statistical Linearization
+
+</u></em><br  />
+
+Bernd Bohnet, Anders Bjorkelund, Jonas Kuhn, Wolfgang Seeker and Sina Zarriess
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-1A">
+  
+  <strong> Session 2-PM-1A: Semantics: Words and Topics  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Learning Syntactic Categories Using Paradigmatic Representations of Word Context
+  
+  
+  </em></u><BR  />
+  
+Mehmet Ali Yatbaz, Enis Sert and Deniz Yuret
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Exploring Topic Coherence over Many Models and Many Topics
+
+</em></u><br  />
+
+Keith Stevens, Philip Kegelmeyer, David Andrzejewski and David Buttler
+
+
+</td></tr>
+
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-1B">
+  
+  <strong> Session 2-PM-1B: Machine Translation: Pruning  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Entropy-based Pruning for Phrase-based Machine Translation
+  
+  
+  </em></u><BR  />
+  
+Wang Ling, Joao Graca, Isabel Trancoso and Alan Black
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Systematic Comparison of Phrase Table Pruning Techniques
+
+</em></u><br  />
+
+Richard Zens, Daisy Stanton and Peng Xu
+
+
+</td></tr>
+
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-1C">
+  
+  <strong> Session 2-PM-1C: Evaluation </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Probabilistic Finite State Machines for Regression-based MT Evaluation
+  
+  
+  </em></u><BR  />
+  
+Mengqiu Wang and Christopher D. Manning
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+An Empirical Investigation of Statistical Significance in NLP
+
+</em></u><br  />
+
+Taylor Berg-Kirkpatrick, David Burkett and Dan Klein
+
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-2A">
+  
+  <strong> Session 2-PM-2A: Information Extraction: Relation and Event Extraction </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Employing Compositional Semantics and Discourse Consistency in Chinese Event Extraction
+  
+  </em></u><BR  />
+  
+Peifeng Li, Guodong Zhou, Qiaoming Zhu and Libin Hou
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Reading The Web with Learned Syntactic-Semantic Inference Rules
+
+</em></u><br  />
+
+Ni Lao, Amarnag Subramanya, Fernando Pereira and William W. Cohen
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Ensemble Semantics for Large-scale Unsupervised Relation Extraction
+
+</u></em><br  />
+
+Bonan Min, Shuming Shi, Ralph Grishman and Chin-Yew Lin
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-2B">
+  
+  <strong> Session 2-PM-2B: Parsing Models and Evaluation </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Forest Reranking through Subtree Ranking
+  
+  </em></u><BR  />
+  
+Richard Farkas and Helmut Schmid
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Parser Showdown at the Wall Street Corral: An Empirical Investigation of Error Types in Parser Output
+
+</em></u><br  />
+
+Jonathan K. Kummerfeld, David Hall, James R. Curran and Dan Klein
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Extending Machine Translation Evaluation Metrics with Lexical Cohesion to Document Level
+</u></em><br  />
+
+Billy T. M. Wong and Chunyu Kit
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-2C">
+  
+  <strong> Session 2-PM-2C: Large-Scale NLP Algorithms </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Fast Large-Scale Approximate Graph Construction for NLP
+  
+  </em></u><BR  />
+  
+Amit Goyal, Hal Daume III and Raul Guerra
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Building a Lightweight Semantic Model for Unsupervised Information Extraction on Short Listings
+
+</em></u><br  />
+
+Doo Soon Kim, Kunal Verma and Peter Yeh
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Sketch Algorithms for Estimating Point Queries in NLP
+</u></em><br  />
+
+Amit Goyal, Hal Daume III and Graham Cormode
+
+</td></tr>
+
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S2-PM-2D">
+  
+  <strong> Session 2-PM-2D: Machine Learning: Inference  </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Monte Carlo MCMC: Efficient Inference by Approximate Sampling
+  
+  </em></u><BR  />
+  
+Sameer Singh, Michael Wick and Andrew McCallum
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+On Amortizing Inference Cost for Structured Prediction
+
+</em></u><br  />
+
+Vivek Srikumar, Gourab Kundu and Dan Roth
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Exact Sampling and Decoding in High-Order Hidden Markov Models
+</u></em><br  />
+
+Simon Carter, Marc Dymetman and Guillaume Bouchard
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-AM-1P">
+  
+  <strong> Session 3-AM-1P: Plenary Session   </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+PATTY: A Taxonomy of Relational Patterns with Semantic Types
+  
+  </em></u><BR  />
+  
+Ndapandula Nakashole, Gerhard Weikum and Fabian Suchanek
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Training Factored PCFGs with Expectation Propagation
+
+</em></u><br  />
+
+David Hall and Dan Klein
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+A Coherence Model Based on Syntactic Patterns
+
+</u></em><br  />
+
+Annie Louis and Ani Nenkova
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-AM-2A">
+  
+  <strong> Session 3-AM-2A: Machine Translation: Decoding </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Language Model Rest Costs and Space-Efficient Storage
+  
+  </em></u><BR  />
+  
+Kenneth Heafield, Philipp Koehn and Alon Lavie
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Document-Wide Decoding for Phrase-Based Statistical Machine Translation
+
+</em></u><br  />
+
+Christian Hardmeier, Joakim Nivre and Jorg Tiedemann
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Left-to-Right Tree-to-String Decoding with Prediction
+
+</u></em><br  />
+
+Yang Feng, Yang Liu, Qun Liu and Trevor Cohn
+
+</td></tr>
+
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-AM-2B">
+  
+  <strong> Session 3-AM-2B: Distributional and Compositional Semantics </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Semantic Compositionality through Recursive Matrix-Vector Spaces
+  
+  </em></u><BR  />
+  
+Richard Socher, Brody Huval, Christopher D. Manning and Andrew Y. Ng
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Polarity Inducing Latent Semantic Analysis
+
+</em></u><br  />
+
+Wen-tau Yih, Geoffrey Zweig and John Platt
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+First Order vs. Higher Order Modification in Distributional Semantics
+
+</u></em><br  />
+
+Gemma Boleda, Eva Maria Vecchi, Miquel Cornudella and Louise McNally
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-AM-2C">
+  
+  <strong> Session 3-AM-2C: Discourse: Coreference Resolution </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Learning-based Multi-Sieve Co-reference Resolution with Knowledge
+  
+  </em></u><BR  />
+  
+Lev Ratinov and Dan Roth
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Joint Learning for Coreference Resolution with Markov Logic
+
+</em></u><br  />
+
+Yang Song, Jing Jiang, Wayne Xin Zhao, Sujian Li and Houfeng Wang
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Resolving "This-issue" Anaphora
+
+</u></em><br  />
+
+Varada Kolhatkar and Graeme Hirst
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-AM-2D">
+  
+  <strong> Session 3-AM-2D: Information Retrieval </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Entity based Q&A Retrieval
+  
+  </em></u><BR  />
+  
+Amit Singh
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Constructing Task-Specific Taxonomies for Document Collection Browsing
+
+</em></u><br  />
+
+Hui Yang
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Besting the Quiz Master: Crowdsourcing Incremental Classification Games
+
+</u></em><br  />
+
+Jordan Boyd-Graber, Brianna Satinoff, He He and Hal Daume III
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-1A">
+  
+  <strong> Session 3-PM-1A: Machine Learning: Transfer and Biases </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Multi-Domain Learning: When Do Domains Matter?
+  
+  </em></u><BR  />
+  
+Mahesh Joshi, Mark Dredze, William W. Cohen and Carolyn Rose
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Biased Representation Learning for Domain Adaptation
+
+</em></u><br  />
+
+Fei Huang and Alexander Yates
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Unambiguity Regularization for Unsupervised Learning of Probabilistic Grammars
+
+</u></em><br  />
+
+Kewei Tu and Vasant Honavar
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-1B">
+  
+  <strong> Session 3-PM-1B: Opinion Mining: Discovering Opinion Expressions </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Extracting Opinion Expressions with semi-Markov Conditional Random Fields
+  
+  </em></u><BR  />
+  
+Bishan Yang and Claire Cardie
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Opinion Target Extraction Using Word-Based Translation Model
+
+</em></u><br  />
+
+Kang Liu, Liheng Xu and Jun Zhao
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Word Salad: Relating Food Prices and Descriptions
+
+</u></em><br  />
+
+Victor Chahuneau, Kevin Gimpel, Bryan R. Routledge, Lily Scherlis and Noah A. Smith
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-1C">
+  
+  <strong> Session 3-PM-1C: Part of Speech Tagging </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Learning to Map into a Universal POS Tagset
+  
+  </em></u><BR  />
+  
+Yuan Zhang, Roi Reichart, Regina Barzilay and Amir Globerson
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Part-of-Speech Tagging for Chinese-English Mixed Texts with Dynamic Features
+
+</em></u><br  />
+
+Jiayi Zhao, Xipeng Qiu, Shu Zhang, Feng Ji and Xuanjing Huang
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Wiki-ly Supervised Part-of-Speech Tagging
+
+</u></em><br  />
+
+Shen Li, Joao Graca and Ben Taskar
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-1D">
+  
+  <strong> Session 3-PM-1D: Word Sense Disambiguation </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Joining Forces Pays Off: Multilingual Joint Word Sense Disambiguation
+  
+  </em></u><BR  />
+  
+Roberto Navigli and Simone Paolo Ponzetto
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A New Minimally-Supervised Framework for Domain Word Sense Disambiguation
+
+</em></u><br  />
+
+Stefano Faralli and Roberto Navigli
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Grounded Models of Semantic Representation
+
+</u></em><br  />
+
+Carina Silberer and Mirella Lapata
+
+</td></tr>
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-2A">
+  
+  <strong> Session 3-PM-2A: Syntax and Parsing: Joint Parsing Models </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Improved Parsing and POS Tagging Using Inter-Sentence Consistency Constraints
+  
+  </em></u><BR  />
+  
+Alexander Rush, Roi Reichart, Michael Collins and Amir Globerson
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+Unified Dependency Parsing of Chinese Morphological and Syntactic Structures
+
+</em></u><br  />
+
+Zhongguo Li and Guodong Zhou
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+A Transition-Based System for Joint Part-of-Speech Tagging and Labeled Non-Projective Dependency Parsing
+
+</u></em><br  />
+
+
+Bernd Bohnet and Joakim Nivre
+
+</td></tr>
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-2B">
+  
+  <strong> Session 3-PM-2B: Social Media </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Identifying Event-related Bursts via Social Media Activities
+  
+  </em></u><BR  />
+  
+Xin Zhao, Baihan Shu, Jing Jiang, Yang Song, Hongfei Yan and Xiaoming Li
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+User Demographics and Language in an Implicit Social Network
+
+</em></u><br  />
+
+Katja Filippova
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Revisiting the Predictability of Language: Response Completion in Social Media
+
+</u></em><br  />
+
+Bo Pang and Sujith Ravi
+
+</td></tr>
+
+
+
+<td colspan="2" class="stitle-into">&nbsp;</td>
+             </tr>
+
+<tr>
+<td width="100%" class="stitle-into"><div align="left"><a name="S3-PM-2C">
+  
+  <strong> Session 3-PM-2C: NLP Applications </strong>
+  
+</a></div></td></tr></table>           
+<table width="100%" height="2" border="0" cellpadding="0" cellspacing="0" bgcolor="#AAAAAA">
+<tr><td> </td></tr></table>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+<tr><td class="tbl-left"><u><em>
+  
+Supervised Text-based Geolocation Using Language Models on an Adaptive Grid
+  
+  </em></u><BR  />
+  
+Stephen Roller, Michael Speriosu, Sarat Rallapalli, Benjamin Wing and Jason Baldridge
+  
+</div></td></tr> <tr><td class="tbl-left"><u><em>
+
+A Discriminative Model for Query Spelling Correction with Latent Structural SVM
+
+</em></u><br  />
+
+Huizhong Duan, Yanen Li, ChengXiang Zhai and Dan Roth
+
+</td></tr><tr><td class="tbl-left"><em><u>
+
+Characterizing Stylistic Elements in Syntactic Structure
+
+</u></em><br  />
+
+Song Feng, Ritwik Banerjee and Yejin Choii
+
+</td></tr>
+      </table>         
+  </tr>
+</table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            <tr>
+              <td colspan="2" class="tbl-tab-line">&nbsp;</td>
+            </tr>
+      </table>         
+			<tr>
+			  <td> </td>
+		</tr>
+		  </table>
+          <table width="100%" border="0" cellpadding="0" cellspacing="0" class="tbl">
+
+            
+          </table></td>
+  </tr>
+    </table></td>
+  </tr>
+</table>   
+          </table></td>
+      </tr>
+    </table></td>
+  </tr>
+      <tr>
+        <td colspan="2" class="stitle-into">&nbsp;</td>
+      </tr>
+      <p>&nbsp;</p></td>
+          </tr>
+          </table></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+</body>
+</html>
